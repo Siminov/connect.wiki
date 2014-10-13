@@ -36,14 +36,14 @@
 
 ## 5. Service
 
-#### 5.1 Creating a service (https://github.com/Siminov/android-connect/wiki/Creating-a-service)
-#### 5.2 Creating a service descriptor (https://github.com/Siminov/android-connect/wiki/Creating-a-service-descriptor)
-#### 5.3 Starting a service (https://github.com/Siminov/android-connect/wiki/Starting-a-service)
-#### 5.4 Shutting down a service (https://github.com/Siminov/android-connect/wiki/Shutting-down-a-service)
-#### 5.5 Types of service execution (https://github.com/Siminov/android-connect/wiki/Types-of-service-execution)
-#### 5.6 Managing the service lifecycle (https://github.com/Siminov/android-connect/wiki/Managing-the-service-lifecycle)
-#### 5.7 Creating a service request (https://github.com/Siminov/android-connect/wiki/Creating-a-service-request)
-#### 5.8 Referring resources (https://github.com/Siminov/android-connect/wiki/Referring-resources)
+#### 5.1 [Creating a service] (https://github.com/Siminov/android-connect/wiki/Creating-a-service)
+#### 5.2 [Creating a service descriptor] (https://github.com/Siminov/android-connect/wiki/Creating-a-service-descriptor)
+#### 5.3 [Starting a service] (https://github.com/Siminov/android-connect/wiki/Starting-a-service)
+#### 5.4 [Shutting down a service] (https://github.com/Siminov/android-connect/wiki/Shutting-down-a-service)
+#### 5.5 [Types of service execution] (https://github.com/Siminov/android-connect/wiki/Types-of-service-execution)
+#### 5.6 [Managing the service lifecycle] (https://github.com/Siminov/android-connect/wiki/Managing-the-service-lifecycle)
+#### 5.7 [Creating a service request] (https://github.com/Siminov/android-connect/wiki/Creating-a-service-request)
+#### 5.8 [Referring resources] (https://github.com/Siminov/android-connect/wiki/Referring-resources)
 
 ## 6. Notification
 
