@@ -1,0 +1,1 @@
+© 2014 Siminov Software Solution LLP. All Rights Reserved.
