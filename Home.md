@@ -47,11 +47,11 @@
 
 ## 6. Notification
 
-#### 6.1 Handing notification (https://github.com/Siminov/android-connect/wiki/Handing-notification)
+- [Handing notification] (https://github.com/Siminov/android-connect/wiki/Handing-notification)
 
 ## 6. Sync
 
-#### 6.1 Creating a sync request (https://github.com/Siminov/android-connect/wiki/Creating-a-sync-request)
+- [Creating a sync request] (https://github.com/Siminov/android-connect/wiki/Creating-a-sync-request)
 
 ## 7. Handling Libraries
 
