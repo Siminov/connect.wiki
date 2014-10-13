@@ -13,3 +13,9 @@ In many ways, the World Wide Web itself, based on HTTP, can be viewed as a REST-
 <p>
 Siminov is a lightweight, comprehensive, open source RESTful web API framework for the Java - Android, Objective C - iOS and C \# - Windows platform. It supports major internet transport, data format, and service descriptor standards like HTTP and HTTPS, SMTP, XML, JSON, Atom, and WADL. 
 
+
+### Get Involved
+Use Siminov and report any bugs or issues you find. See https://www.github.com/Siminov/android-connect/issues for details. Try your hand at fixing some bugs or implementing enhancements. Again, see https://www.github.com/Siminov/android-connect/issues. Engage with the community using mailing lists, forums, IRC, or other ways listed at https://www.github.com/Siminov. Help improve or translate this documentation. Contact us on the developer mailing list if you have interest.Spread the word. Let the rest of your organization know about the benefits of Siminov.
+
+### Github Guide
+This guide is a comprehensive resource for contributing to Siminov â€“ for both new and experienced contributors. It is maintained by the same community that maintains Siminov. We welcome your contributions to Siminov!
