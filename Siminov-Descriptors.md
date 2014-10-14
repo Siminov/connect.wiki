@@ -5,6 +5,9 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 
 - _**Service Descriptor - ServiceDescriptor.si.xml**_: Service Descriptor is the one who defines the schema of database.
 
-- _**Library Descriptor - LibraryDescriptor.si.xml**_: Library Descriptor is the one who defines the properties of library.
+- _**Sync Descriptor - SyncDescriptor.si.xml**_: Sync Descriptor is the one who defines the properties of sync.
 
-- _**Database Mapping Descriptor - DatabaseMappingDescriptor.si.xml**_: Database Mapping Descriptor is one which does ORM, it maps POJO class to database table. 
+- _**Notification Descriptor - NotificationDescriptor.si.xml**_: Notification Descriptor is the one who defines the properties of push notification.
+
+
+- _**Library Descriptor - LibraryDescriptor.si.xml**_: Library Descriptor is the one who defines the properties of library.
