@@ -34,3 +34,5 @@ This method is called after Web Service API is executed.
 <p>
 There are several other lifecycle callback methods that you should use in order to handle service transition change. All of the lifecycle callback methods are discussed later, in the section about Managing the Service Lifecycle.
 
+
+## 2. Creating Service Descriptor
