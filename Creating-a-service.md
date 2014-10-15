@@ -93,7 +93,7 @@ In service descriptor you can define the mode of service execution. Service exec
 A foreground service is a service that's considered to be something the user is actively aware of and thus not a candidate for the system to kill when low on memory. A foreground service must provide a notification for the status bar, which is placed under the "Ongoing" heading, which means that the notification cannot be dismissed unless the service is either stopped or removed from the foreground.
 
 <p>
-<b>Example</b>
+<b>Example</b>:
 For example, a music player that plays music from a service should be set to run in the foreground, because the user is explicitly aware of its operation. The notification in the status bar might indicate the current song and allow the user to launch an service to interact with the music player.
 
 <p>
