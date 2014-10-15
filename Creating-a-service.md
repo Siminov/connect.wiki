@@ -106,5 +106,15 @@ A background service is one which runs without user interaction, it provide a st
 To request that your service run in the background, you have to configure your service descriptor mode property to ASYNC.
 
 
+## Managing the Service lifecycle
+Services are a fundamental building block of Connect Framework and they can exist in a number of different states. The service lifecycle begins with instantiation and ends with destruction, and includes many states in between. When a service changes state, the appropriate lifecycle event method is called, notifing the service of the implending state change and allowing it to execute code in order to adapt to that change. 
 
+<p>
+Within the lifecycle callback methods, you can declare how your service behaves when their is any event on the service. 
 
+###### Overview
+
+	Services are an unusual programming concept specific to Siminov Connect. The service lifecycle is implemented as a collection of methods the application calls throughout the lifecycle of an service. These methods allow developers to implement the functionality that is necessary to satisfy the state and resource management requirements of their applications.
+
+<p>
+It is extremely important for the application developer to analyze the requirements of each service to determine which methods exposed by the service lifecycle need to be implemented. Failure to do this can result in application instability, inconsistant data.
