@@ -225,6 +225,23 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 <p>
 <b>Query Parameters Properties</b>: It is key|value pair property which define the query parameter, if any associated to the API.	
 
+- _**name**_*: Name of Query Parameter. It is mandatory property.
+
+- _**value**_*: Value of Query Parameter. It is mandatory property.
+
+<p>
+<b>Header Parameters Properties</b>: It is key|value pair property which define the header parameter, if any associated to the API.
+
+- _**name**_*: Name of Header Parameter. It is mandatory property.
+
+- _**value**_*: Value of Header Parameter. It is mandatory property.
+
+<p>
+<b>Data Stream</b>: Data part under request. Is is optional property.
+
+
+
+
 
 
 
