@@ -18,7 +18,9 @@ To create a service, you must create a subclass of Service (or an existing subcl
 <p>
 The two most important callback methods are:
 
-#### 1. <b>On Start - (onStart)</b>: This is the first method to be called when a service is created. 
+###### 1. <b>On Start - (onStart)</b>: 
+This is the first method to be called when a service is created. 
 
 
-#### 2. <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: This method is called after Web Service API is executed.
+###### 2. <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: 
+This method is called after Web Service API is executed.
