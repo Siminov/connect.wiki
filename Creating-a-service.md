@@ -35,4 +35,14 @@ This method is called after Web Service API is executed.
 There are several other lifecycle callback methods that you should use in order to handle service transition change. All of the lifecycle callback methods are discussed later, in the section about Managing the Service Lifecycle.
 
 
-## 2. Creating Service Descriptor
+## Creating Service Descriptor
+Using Service Descriptor you can describe the structure of your RESTful Web Service API. To declare your service descriptor, you have to create a service descriptor file in your application assets folder and add the same in your application descriptor too.
+
+```xml
+<service-descriptors>
+	
+		<!-- Service Descriptor -->
+	<service-descriptor>full_path_of_service_descriptor</service-descriptor>
+
+</service-descriptors>
+```
