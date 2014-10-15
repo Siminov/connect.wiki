@@ -129,7 +129,7 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 * <b>Stopped</b>: Service are considered stopped when they finish there process or are terminated.
 * <b>Resume</b>: It is possible for a service that is anywhere from paused to stopped in the lifecycle to be removed from memory by application.
 
-
+![Service Lifecycle] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/service_lifecycle.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2VydmljZV9saWZlY3ljbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk4ODY2N30%3D--b0add1d85d34e5ad53b1fe24bcd8be5956c8bca9)
 
 
 
