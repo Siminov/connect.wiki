@@ -1,5 +1,3 @@
-
-## Starting a Service
 You can start your service by creating its instance, and calling invoke() API. You can also pass additional resources to your service by using below Resource APIs:
 
 * <b>addResource(key_of_your_resource, your_resource)</b>: 
