@@ -45,21 +45,22 @@
 - [Creating a service request] (https://github.com/Siminov/android-connect/wiki/Creating-a-service-request)
 - [Referring resources] (https://github.com/Siminov/android-connect/wiki/Referring-resources)
 
-## 6. Notification
-
-- [Handing notification] (https://github.com/Siminov/android-connect/wiki/Handing-notification)
-
 ## 6. Sync
 
 - [Creating a sync request] (https://github.com/Siminov/android-connect/wiki/Creating-a-sync-request)
 
-## 7. Handling Libraries
+## 7. Notification
+
+- [Handing notification] (https://github.com/Siminov/android-connect/wiki/Handing-notification)
+
+
+## 8. Handling Libraries
 
 - [Setting Up A Library Project] (https://github.com/Siminov/android-orm/wiki/Setting-Up-A-Library-Project)
 - [Referencing A Library Project] (https://github.com/Siminov/android-orm/wiki/Referencing-A-Library-Project)
 - [Configure Application With Library] (https://github.com/Siminov/android-orm/wiki/Configure-Application-With-Library)
 
-## 8. Exceptions
+## 9. Exceptions
 - [Siminov Exception] (https://github.com/Siminov/android-orm/wiki/Siminov-Exception)
 - [Service Exception] (https://github.com/Siminov/android-orm/wiki/Service-Exception)
 - [Connection Exception] (https://github.com/Siminov/android-orm/wiki/Connection-Exception)
@@ -67,7 +68,7 @@
 - [Sync Exception] (https://github.com/Siminov/android-orm/wiki/Sync-Exception)
 
 
-## 9. Siminov Architecture
+## 10. Siminov Architecture
 
 - [Deployment Layer] (https://github.com/Siminov/android-orm/wiki/Deployment-Layer)
 - [Resources Layer] (https://github.com/Siminov/android-orm/wiki/Resources-Layer)
