@@ -123,3 +123,72 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 
 ```
+
+
+> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
+> - Get Properties - getProperties(): It will return all properties associated with Application Descriptor.
+> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
+> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
+> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Application Descriptor properties.
+> - Remove Property - removeProperty(Name of Property): It will remove property from Application Descriptor properties based on name provided.
+
+
+
+## Application Descriptor Elements
+
+###### 1. General properties about application
+
+- _**name**_*: Name of application. It is mandatory field. If any resources is created by Siminov Framework then it will be under this folder name.
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+
+***
+
+- _**descriptor**_: Description of application. It is optional field. 
+
+- _**version**_: Version of application. It is mandatory field. Default is 0.0.
+
+###### 3. Paths of database descriptor's used in application
+- Path of all database descriptor's used in application.
+- Every database descriptor will have its own database object.
+
+
+###### 4. Path of service descriptor's used in application
+- Path of all service descriptor's used in application.
+
+
+###### 5. Path of sync descriptor's used in application
+- Path of all sync descriptor's used in application.
+
+
+###### 6. Properties of notification
+<p> Push notifications let your application notify a user of new messages or events even when the user is not actively using your application. When the user taps the notification, they are sent to your application.		
+
+
+###### 4. Paths of all library descriptors needed by the application.
+
+> <b>Note</b>: 
+> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+
+###### 5. Event handlers implemented by application
+
+- Siminov Framework provides two type of event handlers
+<p> <b>- ISyncEvents:</b>
+It contain events associated with sync operations. such as <b>On Sync Start</b>, <b>On Sync Queued</b>, <b>On Sync Finished</b>, <b>On Sync Terminated</b>
+<p> <b>- INotificationEvents:</b>
+It contain events associated with notification. such as <b>On Notification Registered</b>, <b>On Notification Unregistered</b>, <b>On Notification Message</b>, <b>On Notification Error</b>
+
+- Application can implement these event handlers based on their requirement.
+
+> <b>Note</b>
+> - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
+> - It should always be in root folder of application assets.
+
+
+## Example: Siminov Template Application - Application Descriptor
+
+![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+
