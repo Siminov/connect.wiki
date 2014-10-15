@@ -87,3 +87,7 @@ In service descriptor you can define the mode of service execution. Service exec
 	</requests>
 </service-descriptor>
 ```
+
+
+* <b>Foreground Service</b>
+A foreground service is a service that's considered to be something the user is actively aware of and thus not a candidate for the system to kill when low on memory. A foreground service must provide a notification for the status bar, which is placed under the "Ongoing" heading, which means that the notification cannot be dismissed unless the service is either stopped or removed from the foreground.
