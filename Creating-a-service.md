@@ -137,3 +137,9 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 
 * <b>On Start - onStart()</b>: 
 This is the first method to be called when a service is created.
+
+<p>
+OnStart is always overridden to perform any startup initializations that may be required by a Service such as:
+
+** Initializing variables
+
