@@ -21,8 +21,9 @@ The two most important callback methods are:
 ###### 1. <b>On Start - (onStart)</b>: 
 This is the first method to be called when a service is created. 
 
-* qewq
-* adwq
+* Initializing variables
+* Binding static data to service
+* Binding related screen to service
 
 ###### 2. <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: 
 This method is called after Web Service API is executed.
