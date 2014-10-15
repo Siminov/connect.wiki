@@ -112,8 +112,17 @@ Services are a fundamental building block of Connect Framework and they can exis
 <p>
 Within the lifecycle callback methods, you can declare how your service behaves when their is any event on the service. 
 
-#### Overview
+###### Overview
 Services are an unusual programming concept specific to Siminov Connect. The service lifecycle is implemented as a collection of methods the application calls throughout the lifecycle of an service. These methods allow developers to implement the functionality that is necessary to satisfy the state and resource management requirements of their applications.
 
 <p>
 It is extremely important for the application developer to analyze the requirements of each service to determine which methods exposed by the service lifecycle need to be implemented. Failure to do this can result in application instability, inconsistant data.
+
+###### Lifecycle
+The Service lifecycle comprises a collection of methods exposed within the Service class that provide the developer with a resource management framework. This framework allows developers to meet the unique state management requirements of each service within an application and properly handle resource management.
+
+<p> 
+<b>Service States</b>: Service states can be broken into 4 main group as follows:
+
+
+
