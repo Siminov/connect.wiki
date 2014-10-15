@@ -61,16 +61,4 @@
 - [Sync Exception] (https://github.com/Siminov/android-connect/wiki/Sync-Exception)
 
 
-## 9. Siminov Architecture
-
-- [Deployment Layer] (https://github.com/Siminov/android-connect/wiki/Deployment-Layer)
-- [Resources Layer] (https://github.com/Siminov/android-connect/wiki/Resources-Layer)
-- [Service Layer] (https://github.com/Siminov/android-connect/wiki/Service-Layer)
-- [Notification Layer] (https://github.com/Siminov/android-connect/wiki/Notification-Layer)
-- [Sync Layer] (https://github.com/Siminov/android-connect/wiki/Sync-Layer)
-- [Model Layer] (https://github.com/Siminov/android-connect/wiki/Model-Layer)
-- [Parser Layer] (https://github.com/Siminov/android-connect/wiki/Parser-Layer)
-- [Utils Layer] (https://github.com/Siminov/android-connect/wiki/Utils-Layer)
-
-
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
