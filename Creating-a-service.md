@@ -175,5 +175,6 @@ Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASY
 * <b>On Terminate - onTerminate(SiminovException)</b>: This method is called when there is any exception while executing the service. Once this is called the service will be terminated and release from the memory.
 
 
+## Request
+Basically a service is a group of Requests, each request represent a HTTP method or a action to be performed on the identified resource.
  
-
