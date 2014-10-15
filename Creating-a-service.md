@@ -305,3 +305,9 @@ Basically a service is a group of Requests, each request represent a HTTP method
 	</requests>
 </service-descriptor>
 ```
+
+
+## Referring Resources
+When you are creating Service Descriptor, there will be scenarios where you want to refer resources at a run time. By below ways you can refer resources from descriptor at run time.
+
+* Resource {@resource KEY_OF_RESOURCE}: Passing resource as a parameter to request itself.
