@@ -20,7 +20,7 @@
 - [Configuring Application Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Application-Descriptor)
 - [Configuring Service Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Service-Descriptor)
 - [Configuring Sync Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Sync-Descriptor)
-- [Configuring Library Descriptor] (https://github.com/Siminov/android-orm/wiki/Configuring-Library-Descriptor)
+- [Configuring Library Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Library-Descriptor)
 
 ## 3. Start With Siminov
 
