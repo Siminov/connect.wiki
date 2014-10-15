@@ -1,5 +1,3 @@
-
-## Creating Service Descriptor
 Using Service Descriptor you can describe the structure of your RESTful Web Service API. To declare your service descriptor, you have to create a service descriptor file in your application assets folder and add the same in your application descriptor too.
 
 ```xml
