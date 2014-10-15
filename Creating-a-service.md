@@ -134,3 +134,6 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 
 <b>Lifecycle Methods</b>: As a developer, you can handle state changes by overriding these methods within a service. It's important to note, however, that all lifecycle methods may be called on the UI thread/Non UI thread and may block the OS from performing the next piece of UI work, such as hiding the current screen, displaying a new screen, etc. As such, code in these methods should be as brief as possible to make an application feel well performing. Any long-running tasks should be executed in ASYNC Service mode.
 
+
+* <b>On Start - onStart()</b>: 
+This is the first method to be called when a service is created.
