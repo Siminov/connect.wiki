@@ -141,5 +141,19 @@ This is the first method to be called when a service is created.
 <p>
 OnStart is always overridden to perform any startup initializations that may be required by a Service such as:
 
-*        Initializing variables
+1. Initializing variables
+2. Binding static data to service
+3. Binding related screen to service
+
+<p>
+Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASYNC mode else OnServiceRequestInvoke.
+
+* <b>On Queue - onQueue()</b>: This method is called when the service is put in the queue for the execution
+
+* <b>On Queue - onPause()</b>: This method is called when there is no network. Services should override this method if they need to:
+
+1. Commit unsaved changes to persistent data
+2. Destroy or clean up other objects consuming resources
+3. Display any relevant alerts or dialogs
+
 
