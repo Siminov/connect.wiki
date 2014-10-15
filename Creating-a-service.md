@@ -132,5 +132,5 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 ![Service Lifecycle] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/service_lifecycle.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2VydmljZV9saWZlY3ljbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk4ODY2N30%3D--b0add1d85d34e5ad53b1fe24bcd8be5956c8bca9)
 
 
-
+<b>Lifecycle Methods</b>: As a developer, you can handle state changes by overriding these methods within a service. It's important to note, however, that all lifecycle methods may be called on the UI thread/Non UI thread and may block the OS from performing the next piece of UI work, such as hiding the current screen, displaying a new screen, etc. As such, code in these methods should be as brief as possible to make an application feel well performing. Any long-running tasks should be executed in ASYNC Service mode.
 
