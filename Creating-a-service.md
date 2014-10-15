@@ -157,3 +157,23 @@ Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASY
 3. Display any relevant alerts or dialogs
 
 
+* <b>On Resume - onResume()</b>: The Connect calls this method when the Service is ready to start executing. Services should override this method to perform tasks such as:
+
+1. Display any relevant alerts or dialogs
+2. Wire up external event handlers
+3. Listening for GPS updates
+
+
+* <b>On Finish - onFinish()</b>: This is the final method that is called on a Service instance before itâ€™s destroyed and completely removed from memory. There will be no lifecycle methods called after the Service has been destroyed.
+
+* <b>On Request Invoke - onRequestInvoke(ConnectionRequest)</b>: This method is called before Service calls Web Service API.
+
+
+* <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: This method is called after Web Service API is executed.
+
+
+* <b>On Terminate - onTerminate(SiminovException)</b>: This method is called when there is any exception while executing the service. Once this is called the service will be terminated and release from the memory.
+
+
+ 
+
