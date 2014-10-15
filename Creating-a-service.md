@@ -25,5 +25,12 @@ This is the first method to be called when a service is created.
 * Binding static data to service
 * Binding related screen to service
 
+<p>
+Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASYNC mode else OnServiceRequestInvoke.
+
 ###### 2. <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: 
 This method is called after Web Service API is executed.
+
+<p>
+There are several other lifecycle callback methods that you should use in order to handle service transition change. All of the lifecycle callback methods are discussed later, in the section about Managing the Service Lifecycle.
+
