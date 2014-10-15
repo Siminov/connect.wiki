@@ -13,4 +13,12 @@ When the service resumes, you can re-acquire the necessary resources and resume 
 Lets discuss the basics of how to build and use a service, including a complete discussion of how the service lifecycle works, so you can properly manage the transition between various service states.
 
 ## Creating a Service
+To create a service, you must create a subclass of Service (or an existing subclass of it). In your subclass, you need to implement callback methods that the 	framework calls when the service transitions between various states of its lifecycle, such as when the service is being started, stopped, resumed, or destroyed. 
 
+<p>
+The two most important callback methods are:
+
+#### 1. <b>On Start - (onStart)</b>: This is the first method to be called when a service is created. 
+
+
+#### 2. <b>On Request Finish - onRequestFinish(ConnectionResponse)</b>: This method is called after Web Service API is executed.
