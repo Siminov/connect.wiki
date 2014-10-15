@@ -124,5 +124,13 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 <p> 
 <b>Service States</b>: Service states can be broken into 4 main group as follows:
 
+* <b>Active or Running</b>: Services are considered action or running if they are executing or processing.
+* <b>Paused</b>: When the device goes to sleep, or there is no network communication, the service is considered paused. Paused services are still alive, that is, they maintain all state and member information, and remain attached to the application.
+* <b>Stopped</b>: Service are considered stopped when they finish there process or are terminated.
+* <b>Resume</b>: It is possible for a service that is anywhere from paused to stopped in the lifecycle to be removed from memory by application.
+
+
+
+
 
 
