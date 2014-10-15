@@ -46,3 +46,13 @@ Using Service Descriptor you can describe the structure of your RESTful Web Serv
 
 </service-descriptors>
 ```
+
+<p>
+See the service descriptor element reference in \textbf{Configuration} section for more information about declaring your service.
+
+
+## Starting a Service
+You can start your service by creating its instance, and calling invoke() API. You can also pass additional resources to your service by using below Resource APIs:
+
+* <b>addResource(key_of_your_resource, your_resource)</b>: 
+Using this API you can add additional resources to your service.
