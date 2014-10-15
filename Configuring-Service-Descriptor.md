@@ -246,10 +246,9 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_application_data_folder_structure_for_application_name.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX2FwcGxpY2F0aW9uX2RhdGFfZm9sZGVyX3N0cnVjdHVyZV9mb3JfYXBwbGljYXRpb25fbmFtZS5wbmciLCJleHBpcmVzIjoxNDEzOTkyODUwfQ%3D%3D--5c882ba2e81e44e1edfc397ff17de5095636c847 "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NDYxOX0%3D--df4fe447d60a21cfed5d6d97c9b1f617971ba9bc "ApplicationDescriptor.si.xml file path")
 
 ***
-
 
 
 
