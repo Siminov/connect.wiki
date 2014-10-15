@@ -142,7 +142,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_template_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_application_data_folder_structure_for_application_name.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX2FwcGxpY2F0aW9uX2RhdGFfZm9sZGVyX3N0cnVjdHVyZV9mb3JfYXBwbGljYXRpb25fbmFtZS5wbmciLCJleHBpcmVzIjoxNDEzOTkyODUwfQ%3D%3D--5c882ba2e81e44e1edfc397ff17de5095636c847 "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -188,7 +188,7 @@ It contain events associated with notification. such as <b>On Notification Regis
 > - It should always be in root folder of application assets.
 
 
-## Example: Siminov Template Application - Application Descriptor
+## Example: Siminov Connect Template Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.github.com/Siminov/android-orm/doc-resources/github-wiki-resources/siminov_application_template_application_descriptor_path_example.png "Siminov Template Application")
+![Siminov Template Application] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_application_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX2FwcGxpY2F0aW9uX2Rlc2NyaXB0b3JfcGF0aF9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjE0MTM5OTI5NjN9--05c1d82fb27ae3894aef2bd83d3acbd948792fd7 "Siminov Connect Template Application")
 
