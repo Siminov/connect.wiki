@@ -1,0 +1,231 @@
+Service Descrptor is one which define the structure of your RESTful Web Service API
+
+```xml
+
+			<!-- Design Of ServiceDescriptor.si.xml -->
+
+
+<service-descriptor>
+    
+	<!-- General Service Properties -->
+    	<!-- Mandatory Field -->
+    <property name="name">name_of_service</property>
+    
+    	<!-- Optional Field -->
+    <property name="description">description_of_service</property>
+    
+    	<!-- Optional Field (DEFAULT: HTTP) -->
+    <property name="protocol">HTTP|HTTPS</property>
+    
+    	<!-- Mandatory Field -->
+    <property name="instance">address_of_instance</property>
+    
+    	<!-- Optional Field -->
+    <property name="port">port_number</property>
+
+    	<!-- Optional Field -->
+    <property name="context">context_of_service</property>
+         
+	<!-- Requests -->
+		<!-- Request -->
+    <request>
+            
+		<request>
+
+			<!-- General Request Properties -->
+         
+	        	<!-- Mandatory Field -->
+	       	<property name="name">name_of_request</property>
+         
+         		<!-- Mandatory Field -->
+         	<property name="type">GET|HEAD|POST|PUT|DELETE|TRACE|OPTIONS|CONNECT|PATCH</property>
+
+         		<!-- Mandatory Field -->
+         	<property name="api">full_request_path</property>
+
+         		<!-- Mandatory Field -->
+         	<property name="handler">handler_of_request</property>
+         	
+      			<!-- Optional Field (DEFAULT: SYNC)-->
+      		<property name="mode">SYNC|ASYNC</property>
+
+      		
+      					
+      		<!-- Query Parameters -->
+      			<!-- Query Parameter -->
+      		<query-parameters>
+          
+      			<query-parameter>
+      			    
+      			    <!-- Mandatory Field -->
+      			    <property name="name">name_of_query_parameter</property>
+      			    
+      			    <!-- Mandatory Field -->
+      			    <property name="value">value_of_query_parameter</property>
+      			    
+      			</query-parameter>
+      		
+      		</query-parameters>
+      
+      
+      		<!-- Header Parameters -->
+      			<!-- Header Parameter -->
+      		<header-parameters>
+          
+      			<header-parameter>
+      			    
+      			    <!-- Mandatory Field -->
+      			    <property name="name">name_of_header_parameter</property>
+      			    
+      			    <!-- Mandatory Field -->
+      			    <property name="value">value_of_header_parameter</property>
+      			    
+      			</header-parameter>
+      		
+        	</header-parameters>
+
+      		
+      		<!-- Stream of Data Under Request Body -->
+      			<!-- It is Optional Property -->
+      		<data-stream>stream_of_data</data-stream>	
+     	
+     	</request>
+    </requests>
+    
+</service-descriptor>
+
+
+```
+
+<p>
+<b>Example</b>: Liquor.si.xml file of siminov connect template application.
+
+```xml
+
+<service-descriptor>
+    
+    <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
+    <property name="description">Siminov Connect Liquors Service</property>
+    <property name="protocol">HTTP</property>
+    <property name="instance">10.0.2.2</property>
+    <property name="port">8080</property>
+	<property name="context">CONNECT-ENTERPRISE</property>    
+
+    <requests>
+     	<request>
+
+        	<property name="name">GET-LIQUORS</property>
+         	<property name="type">GET</property>
+         	<property name="api">get-liquors</property>
+         	<property name="handler">siminov.connect.template.services.GetLiquors</property>
+	     	<property name="mode">SYNC</property>
+
+	      	<header-parameters>
+	        	<header-parameter name="Accept">application/xml</header-parameter>
+	          	<header-parameter name="Content-Type">application/xml</header-parameter>
+	      	</header-parameters>
+     	
+		</request>
+     	<request>
+
+        	<property name="name">ADD-LIQUOR</property>
+         	<property name="type">POST</property>
+         	<property name="api">add-liquor</property>
+         	<property name="handler">siminov.connect.template.services.AddLiquor</property>
+	     	<property name="mode">ASYNC</property>
+
+	      	<header-parameters>
+	        	<header-parameter name="Accept">application/xml</header-parameter>
+	          	<header-parameter name="Content-Type">application/xml</header-parameter>
+	      	</header-parameters>
+     	
+		</request>
+     	<request>
+
+        	<property name="name">MODIFY-LIQUOR</property>
+         	<property name="type">PUT</property>
+         	<property name="api">modify-liquor</property>
+         	<property name="handler">siminov.connect.template.services.ModifyLiquor</property>
+	     	<property name="mode">ASYNC</property>
+
+	      	<header-parameters>
+	        	<header-parameter name="Accept">application/xml</header-parameter>
+	          	<header-parameter name="Content-Type">application/xml</header-parameter>
+	      	</header-parameters>
+     	
+		</request>
+     	<request>
+
+        	<property name="name">DELETE-LIQUOR</property>
+         	<property name="type">DELETE</property>
+         	<property name="api">delete-liquor</property>
+         	<property name="handler">siminov.connect.template.services.DeleteLiquor</property>
+	     	<property name="mode">ASYNC</property>
+
+	      	<header-parameters>
+	        	<header-parameter name="Accept">application/xml</header-parameter>
+	          	<header-parameter name="Content-Type">application/xml</header-parameter>
+	          	<header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+	      	</header-parameters>
+     	
+		</request>
+    </requests>
+    
+</service-descriptor>
+
+
+```
+
+
+
+
+> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
+> - Get Properties - getProperties(): It will return all properties associated with Application Descriptor.
+> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
+> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
+> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Application Descriptor properties.
+> - Remove Property - removeProperty(Name of Property): It will remove property from Application Descriptor properties based on name provided.
+
+
+
+## Service Descriptor Elements
+
+###### 1. General properties about service: It contain common properties to a service.
+
+- _**name**_*: Name of the service. It is Mandatory property.
+
+- _**descriptor**_: Description of the service. It is optional property.
+
+- _**protocol**_: HTTP/HTTPS. Protocol used by the service. It is optional property. Default value is HTTP 
+
+- _**instance**_*: Instance (IP Address) of the service. It is mandatory property.
+
+- _**name**_*: Name of the service. It is Mandatory property.
+
+- _**port**_: Port number used by the service. It is optional property.
+
+- _**context**_: Context used by the service. It is optional property.	
+
+
+###### 2. Request: It defines the structure Web Service API
+
+<p>
+<b>Properties</b>: Properties about the Request
+
+- _**name**_*: Name of the Request. It is mandatory property.
+
+- _**type**_*: GET|HEAD|POST|PUT|DELETE|TRACE|OPTIONS|CONNECT|PATCH. Type of API. It is mandatory property.
+
+- _**api**_*: Path of API. It is mandatory field.
+
+- _**handler**_: Handler of the API. It is mandatory property.
+
+- _**mode**_: SYNC|ASYNC. Mode of API. Is is optional property. Default is SYNC.
+
+<p>
+<b>Query Parameters Properties</b>: It is key|value pair property which define the query parameter, if any associated to the API.	
+
+
+
+
+
