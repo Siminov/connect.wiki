@@ -10,4 +10,4 @@ Using Service Descriptor you can describe the structure of your RESTful Web Serv
 ```
 
 <p>
-See the service descriptor element reference in \textbf{Configuration} section for more information about declaring your service.
+See the service descriptor element reference in Configuration section for more information about declaring your service.
