@@ -104,18 +104,6 @@ Basically a service is a group of Requests, each request represent a HTTP method
 ```
 
 
-* <b>CONNECT</b>: Converts the request connection to a transparent TCP/IP tunnel, usually to facilitate SSL-encrypted communication (HTTPS) through an unencrypted HTTP proxy.
-
-```xml
-<service-descriptor>
-	<requests>
-		<request>
-			<property name="type">CONNECT</property>
-		</request>
-	</requests>
-</service-descriptor>
-```
-
 * <b>Patch</b>: Is used to apply partial modifications to a resource.
 
 ```xml
