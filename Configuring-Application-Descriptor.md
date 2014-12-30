@@ -73,15 +73,15 @@ Application Descriptor is the one which connects application to Siminov framewor
 ```
 
 <p>
-<b>Example</b>: ApplicationDescriptor.si.xml file of siminov connect template application.
+<b>Example</b>: ApplicationDescriptor.si.xml file of siminov connect sample application.
 
 ```xml
 								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Connect Tempalte -->
 
 <siminov>
 
-	<property name="name">SIMINOV CONNECT TEMPLATE</property>	
-	<property name="description">Siminov Connect Template Application</property>
+	<property name="name">SIMINOV CONNECT SAMPLE</property>	
+	<property name="description">Siminov Connect Sample Application</property>
 	<property name="version">0.9</property>
 
 	<!-- Database Descriptors -->
@@ -114,9 +114,9 @@ Application Descriptor is the one which connects application to Siminov framewor
 		
 	<!-- Event Handlers -->
 	<event-handlers>
-	    <event-handler>siminov.connect.template.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.connect.template.events.DatabaseEventHandler</event-handler>
-   	    <event-handler>siminov.connect.template.events.NotificationEventHandler</event-handler>
+	    <event-handler>siminov.connect.sample.events.SiminovEventHandler</event-handler>
+	    <event-handler>siminov.connect.sample.events.DatabaseEventHandler</event-handler>
+   	    <event-handler>siminov.connect.sample.events.NotificationEventHandler</event-handler>
 	</event-handlers>
 
 </siminov>
@@ -142,7 +142,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_application_data_folder_structure_for_application_name.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX2FwcGxpY2F0aW9uX2RhdGFfZm9sZGVyX3N0cnVjdHVyZV9mb3JfYXBwbGljYXRpb25fbmFtZS5wbmciLCJleHBpcmVzIjoxNDEzOTkyODUwfQ%3D%3D--5c882ba2e81e44e1edfc397ff17de5095636c847 "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_application_data_folder_structure_for_application_name.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX2FwcGxpY2F0aW9uX2RhdGFfZm9sZGVyX3N0cnVjdHVyZV9mb3JfYXBwbGljYXRpb25fbmFtZS5wbmciLCJleHBpcmVzIjoxNDEzOTkyODUwfQ%3D%3D--5c882ba2e81e44e1edfc397ff17de5095636c847 "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -188,6 +188,6 @@ It contain events associated with notification. such as <b>On Notification Regis
 > - It should always be in root folder of application assets.
 
 
-## Example: Siminov Connect Template Application - Application Descriptor
+## Example: Siminov Connect Sample Application - Application Descriptor
 
-![Siminov Template Application] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NDQzNH0%3D--643f52a5070ccd612622b2c22b7e6c9dde7c9a8d "Siminov Connect Template Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NDQzNH0%3D--643f52a5070ccd612622b2c22b7e6c9dde7c9a8d "Siminov Connect Sample Application")

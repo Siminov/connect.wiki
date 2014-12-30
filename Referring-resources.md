@@ -9,7 +9,7 @@ Passing resource as a parameter to request itself.
 	<property name="name">DELETE-LIQUOR</property>
 	<property name="type">DELETE</property>
 	<property name="api">delete-liquor</property>
-	<property name="handler">siminov.connect.template.services.DeleteLiquor</property>
+	<property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
 	<property name="mode">ASYNC</property>
 
 	<header-parameters>
@@ -35,13 +35,13 @@ Call refered resource location to get value for property.
 	<property name="name">DELETE-LIQUOR</property>
 	<property name="type">DELETE</property>
 	<property name="api">delete-liquor</property>
-	<property name="handler">siminov.connect.template.services.DeleteLiquor</property>
+	<property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
 	<property name="mode">ASYNC</property>
 
 	<header-parameters>
 		<header-parameter name="Accept">application/xml</header-parameter>
 		<header-parameter name="Content-Type">application/xml</header-parameter>
-		<header-parameter name="name">{@refer siminov.connect.template.Refer.getLiquorName}</header-parameter>
+		<header-parameter name="name">{@refer siminov.connect.sample.Refer.getLiquorName}</header-parameter>
 	</header-parameters>
 
 </request>
@@ -57,7 +57,7 @@ Get self reference resource from service descriptor itself.
 	<property name="name">DELETE-LIQUOR</property>
 	<property name="type">DELETE</property>
 	<property name="api">delete-liquor</property>
-	<property name="handler">siminov.connect.template.services.DeleteLiquor</property>
+	<property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
 	<property name="mode">ASYNC</property>
 
 	<header-parameters>

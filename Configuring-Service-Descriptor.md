@@ -98,7 +98,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ```
 
 <p>
-<b>Example</b>: Liquor.si.xml file of siminov connect template application.
+<b>Example</b>: Liquor.si.xml file of siminov connect sample application.
 
 ```xml
 
@@ -117,7 +117,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         	<property name="name">GET-LIQUORS</property>
          	<property name="type">GET</property>
          	<property name="api">get-liquors</property>
-         	<property name="handler">siminov.connect.template.services.GetLiquors</property>
+         	<property name="handler">siminov.connect.sample.services.GetLiquors</property>
 	     	<property name="mode">SYNC</property>
 
 	      	<header-parameters>
@@ -131,7 +131,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         	<property name="name">ADD-LIQUOR</property>
          	<property name="type">POST</property>
          	<property name="api">add-liquor</property>
-         	<property name="handler">siminov.connect.template.services.AddLiquor</property>
+         	<property name="handler">siminov.connect.sample.services.AddLiquor</property>
 	     	<property name="mode">ASYNC</property>
 
 	      	<header-parameters>
@@ -145,7 +145,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         	<property name="name">MODIFY-LIQUOR</property>
          	<property name="type">PUT</property>
          	<property name="api">modify-liquor</property>
-         	<property name="handler">siminov.connect.template.services.ModifyLiquor</property>
+         	<property name="handler">siminov.connect.sample.services.ModifyLiquor</property>
 	     	<property name="mode">ASYNC</property>
 
 	      	<header-parameters>
@@ -159,7 +159,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         	<property name="name">DELETE-LIQUOR</property>
          	<property name="type">DELETE</property>
          	<property name="api">delete-liquor</property>
-         	<property name="handler">siminov.connect.template.services.DeleteLiquor</property>
+         	<property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
 	     	<property name="mode">ASYNC</property>
 
 	      	<header-parameters>
@@ -246,7 +246,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NTAzMH0%3D--319ed5d3f67a84c5cb52e93060ec03f1cc9cabca "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NTAzMH0%3D--319ed5d3f67a84c5cb52e93060ec03f1cc9cabca "ApplicationDescriptor.si.xml file path")
 
 ***
 

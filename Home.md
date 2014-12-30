@@ -25,7 +25,7 @@
 ## 3. Start With Siminov
 
 ### 3.1 Initializing Siminov
-- [Initializing] (https://github.com/Siminov/android-orm/wiki/Initializing-Siminov)
+- [Initializing] (https://github.com/Siminov/android-connect/wiki/Initializing-Siminov)
 
 
 ## 4. Event Notifiers
@@ -61,4 +61,4 @@
 - [Sync Exception] (https://github.com/Siminov/android-connect/wiki/Sync-Exception)
 
 
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-orm)
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-connect)

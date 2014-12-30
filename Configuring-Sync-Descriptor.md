@@ -27,7 +27,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 ```
 
 <p>
-<b>Example</b>: SyncDescriptor.si.xml file of siminov connect template.
+<b>Example</b>: SyncDescriptor.si.xml file of siminov connect sample.
 
 ```xml
 <sync-descriptor>
@@ -69,7 +69,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_template_sync_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3N5bmNfcGF0aF9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjE0MTM5OTQzMzV9--edb895d387d859f429a6396019f59c0fee0088ab "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_sync_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3N5bmNfcGF0aF9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjE0MTM5OTQzMzV9--edb895d387d859f429a6396019f59c0fee0088ab "ApplicationDescriptor.si.xml file path")
 
 ***
 

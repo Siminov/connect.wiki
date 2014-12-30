@@ -49,16 +49,16 @@ Library Descriptor is the which defines the properties of library.
 ```
 
 <p>
-<b>Example</b>: LibraryDescriptor.si.xml file of siminov library template.
+<b>Example</b>: LibraryDescriptor.si.xml file of siminov library sample.
 
 ```xml
 <library-descriptor>
 
-	<property name="name">SIMINOV ORM LIBRARY TEMPLATE</property>
-	<property name="description">Siminov ORM Library Template</property>
+	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+	<property name="description">Siminov Core Library Sample</property>
 
 	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-ORM-TEMPLATE.Credential.si.xml</database-mapping-descriptor>
+		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
 	</database-mapping-descriptors>
 	 
 </library-descriptor>
@@ -104,10 +104,10 @@ Library Descriptor is the which defines the properties of library.
 
 
 
-## Example: Siminov Connect Template Application - Library Descriptor
+## Example: Siminov Connect Sample Application - Library Descriptor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_library_template_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9saWJyYXJ5X3RlbXBsYXRlX3BhdGhfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDEzOTk0OTY1fQ%3D%3D--dd68b41710352853b972ce62ee5c8a072bfefbc5 "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_library_sample_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9saWJyYXJ5X3RlbXBsYXRlX3BhdGhfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDEzOTk0OTY1fQ%3D%3D--dd68b41710352853b972ce62ee5c8a072bfefbc5 "ApplicationDescriptor.si.xml file path")
 
 ***
