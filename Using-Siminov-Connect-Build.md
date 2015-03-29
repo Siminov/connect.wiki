@@ -1,4 +1,4 @@
-- Download Siminov Connect jar from http://www.siminov.github.io/android-connect/builds.html
+- Download Siminov Connect jar from http://www.siminov.github.io/android-connect/build.html
 - Add Siminov Connect jar into your application libs folder.
 
 
