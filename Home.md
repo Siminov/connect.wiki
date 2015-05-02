@@ -1,6 +1,6 @@
 # Siminov Connect (RESTful) - Android Wiki 
 
-> Siminov Framework (Connect) is a open source framework used to consume RESTful Web Services. Using this app developer can easly consume data from any  of web services without worrying abount underlying architecture of communication.
+> Siminov Framework (Connect) is a open source framework used to consume RESTful Web Services. Using this app developer can easily consume data from any  of web services without worrying about underlying architecture of communication.
 
 > - [Get Involved] (https://github.com/Siminov/android-connect/wiki/Preface)
 
