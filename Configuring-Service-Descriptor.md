@@ -327,12 +327,17 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ```
 
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
-> - Get Properties - getProperties(): It will return all properties associated with Application Descriptor.
-> - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
-> - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
-> - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Application Descriptor properties.
-> - Remove Property - removeProperty(Name of Property): It will remove property from Application Descriptor properties based on name provided.
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
+> - **Get Properties - [Android:getProperties | iOS:getProperties | Windows:getProperties]**: It will return all properties associated with Application Descriptor.
+>
+> - **Get Property - [Android:getProperty(Name-of-Property) | iOS:getProperty:Name-of-Property | Windows:GetProperty(Name-of-Property)]**: It will return property value associated with property name provided.
+>
+> - **Contains Property - [Android:containsProperty(Name-of-Property) | iOS:containsProperty:Name-of-Property | Windows:containsProperty(Name-of-Property)]**: It will return TRUE/FALSE whether property exists or not.
+>
+> - **Add Property - [Android:addProperty(Name-of-Property, Value-of-Property) | iOS:addProperty:Name-of-Property  value:Value-of-Property) | Windows:AddProperty(Name-of-Property, Value-of-Property)]**: It will add new property to the collection of Application Descriptor properties.
+>
+> - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty(Name-of-Property) | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
 
 
 
@@ -397,6 +402,5 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NTAzMH0%3D--319ed5d3f67a84c5cb52e93060ec03f1cc9cabca "ApplicationDescriptor.si.xml file path")
 
 ***
-
 
 
