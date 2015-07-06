@@ -247,6 +247,24 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
+**iOS Sample - Application data folder based on name defined**
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/doc-resources/github-wiki-resources/siminov_connect_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+
+***
+
+**Windows Sample - Application data folder based on name defined**
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/doc-resources/github-wiki-resources/siminov_connect_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
+
+***
+
+
+
 - _**descriptor**_: Description of application. It is optional field. 
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
