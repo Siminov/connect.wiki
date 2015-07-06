@@ -85,10 +85,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
                     <!-- It is Optional Property -->
                 <data-stream>stream_of_data</data-stream>	
      	
-        </request>
-    </requests>
-    
-</service-descriptor>
+            </request>
+        </requests>
+     
+    </service-descriptor>
 
 
 ```
