@@ -1,128 +1,221 @@
 Application Descriptor is the one which connects application to Siminov framework. It provide basic information about application, which defines the behaviour of application.
 
 ```xml
-				<!-- Design Of ApplicationDescriptor.si.xml -->
 
-<siminov>
+                    <!-- Design Of ApplicationDescriptor.si.xml -->
+    <siminov>
     
-	<!-- General Application Description Properties -->
+        <!-- General Application Description Properties -->
+            <!-- Mandatory Field -->
+        <property name="name">application_name</property>	
 	
-		<!-- Mandatory Field -->
-	<property name="name">application_name</property>	
+            <!-- Optional Field -->
+        <property name="description">application_description</property>
 	
-		<!-- Optional Field -->
-	<property name="description">application_description</property>
-	
-		<!-- Mandatory Field (Default is 0.0) -->
-	<property name="version">application_version</property>
+            <!-- Mandatory Field (Default is 0.0) -->
+        <property name="version">application_version</property>
 
 
+        <!-- Database Descriptors Used By Application (zero-to-many) -->	
+            <!-- Optional Fields -->
+        <database-descriptors>
+            <database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
+        </database-descriptors>
 	
-	<!-- Database Descriptors Used By Application (zero-to-many) -->	
-		<!-- Optional Fields -->
-	<database-descriptors>
-		<database-descriptor>full_path_of_database_descriptor_file</database-descriptor>
-	</database-descriptors>
-		
-
-   	<!-- Service Descriptors -->
-    <service-descriptors>
+	
+        <!-- Service Descriptors -->
+        <service-descriptors>
   		
-  			<!-- Service Descriptor -->
-        <service-descriptor>full_path_of_service_descriptor</service-descriptor>
+            <!-- Service Descriptor -->
+            <service-descriptor>full_path_of_service_descriptor</service-descriptor>
     
-    </service-descriptors>
+        </service-descriptors>
 
-    
 	
-    <!-- Sync Descriptors -->
-    	<!-- Sync Descriptor -->
-    <sync-descriptors>
+        <!-- Sync Descriptors -->
+            <!-- Sync Descriptor -->
+        <sync-descriptors>
         
-		<sync-descriptor>full_path_of_sync_descriptor</sync-descriptor>
+            <sync-descriptor>full_path_of_sync_descriptor</sync-descriptor>
         
-    </sync-descriptors>
+        </sync-descriptors>
     
 
-    <!-- Notification Descriptor -->
-    <notification-descriptor>
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
         
-        	<!-- Optional Field -->
-        <property name="name_of_property">value_of_property</property>
+                <!-- Optional Field -->
+            <property name="name_of_property">value_of_property</property>
 
-    </notification-descriptor>
-    
+        </notification-descriptor>
 		
 	
-	<!-- Library Descriptors Used By Application (zero-to-many) -->
-		<!-- Optional Fields -->
-	<library-descriptors>
-	 	<library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
-	</librar-descriptors>
+        <!-- Library Descriptors Used By Application (zero-to-many) -->
+            <!-- Optional Fields -->
+        <library-descriptors>
+            <library-descriptor>full_path_of_library_descriptor_file</library-descriptor>   
+        </librar-descriptors>
 	
 		
-	<!-- Event Handlers Implemented By Application (zero-to-many) -->
-	
-		<!-- Optional Fields -->
-	<event-handlers>
-		<event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
-	</event-handlers>
+        <!-- Event Handlers Implemented By Application (zero-to-many) -->
+            <!-- Optional Fields -->
+        <event-handlers>
+            <event-handler>full_class_path_of_event_handler_(ISiminovHandler/IDatabaseHandler)</event-handler>
+        </event-handlers>
 
-</siminov>
+    </siminov>
 
 ```
-
-<p>
-<b>Example</b>: ApplicationDescriptor.si.xml file of siminov connect sample application.
 
 ```xml
-								<!-- Example: ApplicationDescriptor.si.xml Of Siminov Connect Tempalte -->
 
-<siminov>
+                  <!-- Android Sample: ApplicationDescriptor.si.xml -->
 
-	<property name="name">SIMINOV CONNECT SAMPLE</property>	
-	<property name="description">Siminov Connect Sample Application</property>
-	<property name="version">0.9</property>
+    <siminov>
 
-	<!-- Database Descriptors -->
-	<database-descriptors>
-		<database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
-	</database-descriptors>
+        <property name="name">SIMINOV CONNECT SAMPLE</property>	
+        <property name="description">Siminov Connect Sample Application</property>
+        <property name="version">0.9</property>
+
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
 
 	
-	<!-- Service Descriptors -->
-	<service-descriptors>
-	    <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
-	    <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
-	    <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
-	</service-descriptors>
+        <!-- Service Descriptors -->
+        <service-descriptors>
+            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+        </service-descriptors>
 	
 	
-	<!-- Sync Descriptors -->
-	<syn-descriptors>
-	    <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
-	    <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
-	</syn-descriptors>
+        <!-- Sync Descriptors -->
+        <syn-descriptors>
+            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+        </syn-descriptors>
 	
 
-    <!-- Notification Descriptor -->
-    <notification-descriptor>
-        <property name="sender_id">251333150904</property>
-    </notification-descriptor>
-
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
+            <property name="sender_id">251333150904</property>
+        </notification-descriptor>
     
 		
-	<!-- Event Handlers -->
-	<event-handlers>
-	    <event-handler>siminov.connect.sample.events.SiminovEventHandler</event-handler>
-	    <event-handler>siminov.connect.sample.events.DatabaseEventHandler</event-handler>
-   	    <event-handler>siminov.connect.sample.events.NotificationEventHandler</event-handler>
-	</event-handlers>
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>siminov.connect.sample.events.SiminovEventHandler</event-handler>
+            <event-handler>siminov.connect.sample.events.DatabaseEventHandler</event-handler>
+            <event-handler>siminov.connect.sample.events.NotificationEventHandler</event-handler>
+        </event-handlers>
 
-</siminov>
+    </siminov>
 
 
 ```
+
+
+```xml
+								
+               <!-- iOS Sample: ApplicationDescriptor.si.xml -->
+
+    <siminov>
+
+        <property name="name">SIMINOV CONNECT SAMPLE</property>	
+        <property name="description">Siminov Connect Sample Application</property>
+        <property name="version">0.9</property>
+
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
+
+	
+        <!-- Service Descriptors -->
+        <service-descriptors>
+            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+        </service-descriptors>
+	
+	
+        <!-- Sync Descriptors -->
+        <syn-descriptors>
+            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+        </syn-descriptors>
+	
+
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
+            <property name="sender_id">251333150904</property>
+        </notification-descriptor>
+
+    	
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>SiminovEventHandler</event-handler>
+            <event-handler>DatabaseEventHandler</event-handler>
+            <event-handler>NotificationEventHandler</event-handler>
+        </event-handlers>
+
+    </siminov>
+
+
+```
+
+
+```xml
+	
+                  <!-- Windows Sample: ApplicationDescriptor.si.xml -->
+
+    <siminov>
+
+        <property name="name">SIMINOV CONNECT SAMPLE</property>	
+        <property name="description">Siminov Connect Sample Application</property>
+        <property name="version">0.9</property>
+
+        <!-- Database Descriptors -->
+        <database-descriptors>
+            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+        </database-descriptors>
+
+	
+        <!-- Service Descriptors -->
+        <service-descriptors>
+            <service-descriptor>Liquor-Services/Liquors.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/LiquorBrands.si.xml</service-descriptor>
+            <service-descriptor>Liquor-Services/NotificationService.si.xml</service-descriptor>
+        </service-descriptors>
+	
+	
+        <!-- Sync Descriptors -->
+        <syn-descriptors>
+            <sync-descriptor>Liquor-Sync/Liquors.si.xml</sync-descriptor>
+            <sync-descriptor>Liquor-Sync/LiquorBrands.si.xml</sync-descriptor>
+        </syn-descriptors>
+	
+
+        <!-- Notification Descriptor -->
+        <notification-descriptor>
+            <property name="sender_id">251333150904</property>
+        </notification-descriptor>
+
+		
+        <!-- Event Handlers -->
+        <event-handlers>
+            <event-handler>Siminov.Connect.Sample.Events.SiminovEventHandler</event-handler>
+            <event-handler>Siminov.Connect.Sample.Events.DatabaseEventHandler</event-handler>
+            <event-handler>Siminov.Connect.Sample.Events.NotificationEventHandler</event-handler>
+        </event-handlers>
+
+    </siminov>
+
+
+```
+
 
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
