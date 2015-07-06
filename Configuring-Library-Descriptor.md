@@ -1,74 +1,110 @@
 Library Descriptor is the which defines the properties of library.
 
 ```xml
-		<!-- Design Of LibraryDescriptor.si.xml -->
 
+                 <!-- Design Of LibraryDescriptor.si.xml -->
 
-<library-descriptor>
+    <library-descriptor>
 
-    <!-- General Properties Of Library -->
-    
-    <!-- Mandatory Field -->
-	<property name="name">name_of_library</property>
+        <!-- General Properties Of Library -->
+            <!-- Mandatory Field -->
+        <property name="name">name_of_library</property>
 	
-	<!-- Optional Field -->
-	<property name="description">description_of_library</property>
+            <!-- Optional Field -->
+        <property name="description">description_of_library</property>
 
 	
-	
-	<!-- Database Mappings Needed Under This Library Descriptor -->
-	
-	<!-- Optional Field -->
-		<!-- Database Mappings -->
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
-	</database-mapping-descriptors>
+        <!-- Database Mappings Needed Under This Library Descriptor -->
+            <!-- Optional Field -->
+		
+            <!-- Database Mapping Descriptors -->
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>name_of_database_descriptor.full_path_of_database_mapping_descriptor_file</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
 	
-	<!-- Service Descriptors -->
+        <!-- Service Descriptors -->
+            <!-- Optional Field -->
 		
-	<!-- Optional Field -->
-		<!-- Service Descriptor -->
-	<service-descriptors>
-	    <service-descriptor>full_path_of_service-descriptor_file</service-descriptor>
-	</service-descriptors>
+            <!-- Service Descriptor -->
+        <service-descriptors>
+            <service-descriptor>full_path_of_service-descriptor_file</service-descriptor>
+        </service-descriptors>
 	
 	
-	<!-- Sync Descriptors -->
+        <!-- Sync Descriptors -->
+            <!-- Optional Field -->
+		
+            <!-- Sync Descriptor -->
+        <sync-descriptors>
+            <sync-descriptor>full_path_of_sync_descriptor_file</sync-descriptor>
+        </sync-descriptors>
 	
-	<!-- Optional Field -->
-		<!-- Sync Descriptor -->
-	<sync-descriptors>
-	    <sync-descriptor>full_path_of_sync_descriptor_file</sync-descriptor>
-	</sync-descriptors>
-	
-	
-</library-descriptor>
-
+    </library-descriptor>
 
 ```
 
-<p>
-<b>Example</b>: LibraryDescriptor.si.xml file of siminov library sample.
 
 ```xml
-<library-descriptor>
 
-	<property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
-	<property name="description">Siminov Core Library Sample</property>
+               <!-- Android Sample: Library Descriptor -->
 
-	<database-mapping-descriptors>
-		<database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
-	</database-mapping-descriptors>
+    <library-descriptor>
+
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
 	 
-</library-descriptor>
+    </library-descriptor>
 
 ```
 
 
-> <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
+```xml
+ 
+                <!-- iOS Sample: Library Descriptor -->
+
+    <library-descriptor>
+
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+	  
+    </library-descriptor>
+
+```
+
+```xml
+
+                 <!-- Windows Sample: Library Descriptor -->
+
+    <library-descriptor>
+
+        <property name="name">SIMINOV CORE LIBRARY SAMPLE</property>
+        <property name="description">Siminov Core Library Sample</property>
+
+        <database-mapping-descriptors>
+            <database-mapping-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</database-mapping-descriptor>
+        </database-mapping-descriptors>
+	  
+    </library-descriptor>
+
+```
+
+
+
+> **Note**: Application Developer can provide their own properties also, and by using following API's they can use properties.
+>
 > - Get Properties - getProperties(): It will return all properties associated with Application Descriptor.
+>
 > - Get Property - getProperty(Name of Property): It will return property value associated with property name provided.
+>
 > - Contains Property - containsProperty(Name of Property): It will return TRUE/FALSE whether property exists or not.
 > - Add Property - addProperty(Name of Property, Value of Property ): It will add new property to the  collection of Application Descriptor properties.
 > - Remove Property - removeProperty(Name of Property): It will remove property from Application Descriptor properties based on name provided.
