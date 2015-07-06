@@ -1,4 +1,4 @@
-Consuming RESTful Web services that seemlessly support your data in a variety of representation media types and abtract away the low-level details of the client-server communication is not an easy task without a good toolkit. Siminov RESTful Web Services framework is a open source, it is a powerful and flexible toolkit that makes it easy to consume RESTful Services. 
+Consuming RESTful Web services that seemlessly support your data in a variety of representation media types and abtract away the low-level details of the client-server communication is not an easy task without a good toolkit. Connect RESTful Web Services Framework is a open source, it is a powerful and flexible toolkit that makes it easy to consume RESTful Services. 
 
 ### Representation State Transfer
 
