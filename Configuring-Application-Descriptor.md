@@ -243,7 +243,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_application_data_folder_structure_for_application_name.png"Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_application_data_folder_structure_for_application_name.png "Application Data Folder Based On Name Defined")
 
 ***
 
