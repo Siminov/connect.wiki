@@ -1,6 +1,7 @@
 Sync Descriptor is the one which define synchronization of data through service.
 
 ```xml
+
                 <!-- Sync Descriptor Design -->
     <sync-descriptor>
             
@@ -43,6 +44,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 
 ```xml
+
                <!-- iOS Sample: Sync Descriptor -->
 
     <sync-descriptor>
