@@ -340,7 +340,6 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 > - **Remove Property - [Android:removeProperty(Name-of-Property) | iOS:removeProperty(Name-of-Property) | Windows:RemoveProperty(Name-of-Property)]**: It will remove property from Application Descriptor properties based on name provided.
 
 
-
 ## Service Descriptor Elements
 
 ###### 1. General properties about service: It contain common properties to a service.
@@ -362,8 +361,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ###### 2. Request: It defines the structure Web Service API
 
-<p>
-<b>Properties</b>: Properties about the Request
+**Properties**: Properties about the Request
 
 - _**name**_*: Name of the Request. It is mandatory property.
 
@@ -375,32 +373,54 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 - _**mode**_: SYNC|ASYNC. Mode of API. Is is optional property. Default is SYNC.
 
-<p>
-<b>Query Parameters Properties</b>: It is key|value pair property which define the query parameter, if any associated to the API.	
+
+**Query Parameters Properties**: It is key|value pair property which define the query parameter, if any associated to the API.	
 
 - _**name**_*: Name of Query Parameter. It is mandatory property.
 
 - _**value**_*: Value of Query Parameter. It is mandatory property.
 
-<p>
-<b>Header Parameters Properties</b>: It is key|value pair property which define the header parameter, if any associated to the API.
+
+**Header Parameters Properties**: It is key|value pair property which define the header parameter, if any associated to the API.
 
 - _**name**_*: Name of Header Parameter. It is mandatory property.
 
 - _**value**_*: Value of Header Parameter. It is mandatory property.
 
-<p>
-<b>Data Stream</b>: Data part under request. Is is optional property.
+
+**Data Stream**: Data part under request. Is is optional property.
 
 
-> <b>Note</b>
+> **Note**
+>
 > You can specify any name for ServiceDescriptor.si.xml file.
 
 
-***
-
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NTAzMH0%3D--319ed5d3f67a84c5cb52e93060ec03f1cc9cabca "ApplicationDescriptor.si.xml file path")
+###### Android Sample: Service Descriptor
 
 ***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+
+***
+
+
+###### iOS Sample: Service Descriptor
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+
+***
+
+
+###### Windows Sample: Service Descriptor
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+
+***
+
 
 
