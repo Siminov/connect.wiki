@@ -2,94 +2,90 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ```xml
 
-			<!-- Design Of ServiceDescriptor.si.xml -->
+                  <!-- Design Of ServiceDescriptor.si.xml -->
+    <service-descriptor>
+    
+        <!-- General Service Properties -->
+            <!-- Mandatory Field -->
+        <property name="name">name_of_service</property>
+    
+             <!-- Optional Field -->
+        <property name="description">description_of_service</property>
+    
+             <!-- Optional Field (DEFAULT: HTTP) -->
+        <property name="protocol">HTTP|HTTPS</property>
+    
+             <!-- Mandatory Field -->
+        <property name="instance">address_of_instance</property>
+    
+             <!-- Optional Field -->
+        <property name="port">port_number</property>
 
-
-<service-descriptor>
-    
-	<!-- General Service Properties -->
-    	<!-- Mandatory Field -->
-    <property name="name">name_of_service</property>
-    
-    	<!-- Optional Field -->
-    <property name="description">description_of_service</property>
-    
-    	<!-- Optional Field (DEFAULT: HTTP) -->
-    <property name="protocol">HTTP|HTTPS</property>
-    
-    	<!-- Mandatory Field -->
-    <property name="instance">address_of_instance</property>
-    
-    	<!-- Optional Field -->
-    <property name="port">port_number</property>
-
-    	<!-- Optional Field -->
-    <property name="context">context_of_service</property>
+             <!-- Optional Field -->
+        <property name="context">context_of_service</property>
          
-	<!-- Requests -->
-		<!-- Request -->
-    <request>
+        <!-- Requests -->
+            <!-- Request -->
+        <request>
             
-		<request>
+            <request>
 
-			<!-- General Request Properties -->
+                <!-- General Request Properties -->
+                    <!-- Mandatory Field -->
+                <property name="name">name_of_request</property>
          
-	        	<!-- Mandatory Field -->
-	       	<property name="name">name_of_request</property>
-         
-         		<!-- Mandatory Field -->
-         	<property name="type">GET|HEAD|POST|PUT|DELETE|TRACE|OPTIONS|CONNECT|PATCH</property>
+                    <!-- Mandatory Field -->
+                <property name="type">GET|HEAD|POST|PUT|DELETE|TRACE|OPTIONS|CONNECT|PATCH</property>
 
-         		<!-- Mandatory Field -->
-         	<property name="api">full_request_path</property>
+                    <!-- Mandatory Field -->
+                <property name="api">full_request_path</property>
 
-         		<!-- Mandatory Field -->
-         	<property name="handler">handler_of_request</property>
+                    <!-- Mandatory Field -->
+                <property name="handler">handler_of_request</property>
          	
-      			<!-- Optional Field (DEFAULT: SYNC)-->
-      		<property name="mode">SYNC|ASYNC</property>
+                    <!-- Optional Field (DEFAULT: SYNC)-->
+                <property name="mode">SYNC|ASYNC</property>
 
-      		
       					
-      		<!-- Query Parameters -->
-      			<!-- Query Parameter -->
-      		<query-parameters>
+                <!-- Query Parameters -->
+                    <!-- Query Parameter -->
+                <query-parameters>
           
-      			<query-parameter>
+                    <query-parameter>
       			    
-      			    <!-- Mandatory Field -->
-      			    <property name="name">name_of_query_parameter</property>
+                            <!-- Mandatory Field -->
+                        <property name="name">name_of_query_parameter</property>
       			    
-      			    <!-- Mandatory Field -->
-      			    <property name="value">value_of_query_parameter</property>
+                            <!-- Mandatory Field -->
+                        <property name="value">value_of_query_parameter</property>
       			    
-      			</query-parameter>
+                    </query-parameter>
       		
-      		</query-parameters>
+                </query-parameters>
       
       
-      		<!-- Header Parameters -->
-      			<!-- Header Parameter -->
-      		<header-parameters>
+                <!-- Header Parameters -->
+                    <!-- Header Parameter -->
+                <header-parameters>
           
-      			<header-parameter>
+                    <header-parameter>
       			    
-      			    <!-- Mandatory Field -->
-      			    <property name="name">name_of_header_parameter</property>
+                            <!-- Mandatory Field -->
+                        <property name="name">name_of_header_parameter</property>
       			    
-      			    <!-- Mandatory Field -->
-      			    <property name="value">value_of_header_parameter</property>
+                            <!-- Mandatory Field -->
+                        <property name="value">value_of_header_parameter</property>
       			    
-      			</header-parameter>
+                    </header-parameter>
       		
-        	</header-parameters>
+                </header-parameters>
 
       		
-      		<!-- Stream of Data Under Request Body -->
-      			<!-- It is Optional Property -->
-      		<data-stream>stream_of_data</data-stream>	
+                <!-- Stream of Data Under Request Body -->
+                    <!-- It is Optional Property -->
+                <data-stream>stream_of_data</data-stream>	
      	
-     	</request>
+        </request>
     </requests>
     
 </service-descriptor>
@@ -97,86 +93,238 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ```
 
-<p>
-<b>Example</b>: Liquor.si.xml file of siminov connect sample application.
 
 ```xml
 
-<service-descriptor>
+                    <!-- Android Sample: Service Descriptor -->
+
+    <service-descriptor>
     
-    <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
-    <property name="description">Siminov Connect Liquors Service</property>
-    <property name="protocol">HTTP</property>
-    <property name="instance">10.0.2.2</property>
-    <property name="port">8080</property>
-	<property name="context">CONNECT-ENTERPRISE</property>    
+        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
+        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="protocol">HTTP</property>
+        <property name="instance">10.0.2.2</property>
+        <property name="port">8080</property>
+        <property name="context">CONNECT-ENTERPRISE</property>    
 
-    <requests>
-     	<request>
+        <requests>
+            <request>
 
-        	<property name="name">GET-LIQUORS</property>
-         	<property name="type">GET</property>
-         	<property name="api">get-liquors</property>
-         	<property name="handler">siminov.connect.sample.services.GetLiquors</property>
-	     	<property name="mode">SYNC</property>
+                <property name="name">GET-LIQUORS</property>
+                <property name="type">GET</property>
+                <property name="api">get-liquors</property>
+                <property name="handler">siminov.connect.sample.services.GetLiquors</property>
+                <property name="mode">SYNC</property>
 
-	      	<header-parameters>
-	        	<header-parameter name="Accept">application/xml</header-parameter>
-	          	<header-parameter name="Content-Type">application/xml</header-parameter>
-	      	</header-parameters>
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
      	
-		</request>
-     	<request>
+            </request>
+            <request>
 
-        	<property name="name">ADD-LIQUOR</property>
-         	<property name="type">POST</property>
-         	<property name="api">add-liquor</property>
-         	<property name="handler">siminov.connect.sample.services.AddLiquor</property>
-	     	<property name="mode">ASYNC</property>
+                <property name="name">ADD-LIQUOR</property>
+                <property name="type">POST</property>
+                <property name="api">add-liquor</property>
+                <property name="handler">siminov.connect.sample.services.AddLiquor</property>
+                <property name="mode">ASYNC</property>
 
-	      	<header-parameters>
-	        	<header-parameter name="Accept">application/xml</header-parameter>
-	          	<header-parameter name="Content-Type">application/xml</header-parameter>
-	      	</header-parameters>
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
      	
-		</request>
-     	<request>
+            </request>
+            <request>
 
-        	<property name="name">MODIFY-LIQUOR</property>
-         	<property name="type">PUT</property>
-         	<property name="api">modify-liquor</property>
-         	<property name="handler">siminov.connect.sample.services.ModifyLiquor</property>
-	     	<property name="mode">ASYNC</property>
+                <property name="name">MODIFY-LIQUOR</property>
+                <property name="type">PUT</property>
+                <property name="api">modify-liquor</property>
+                <property name="handler">siminov.connect.sample.services.ModifyLiquor</property>
+                <property name="mode">ASYNC</property>
 
-	      	<header-parameters>
-	        	<header-parameter name="Accept">application/xml</header-parameter>
-	          	<header-parameter name="Content-Type">application/xml</header-parameter>
-	      	</header-parameters>
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
      	
-		</request>
-     	<request>
+            </request>
+            <request>
 
-        	<property name="name">DELETE-LIQUOR</property>
-         	<property name="type">DELETE</property>
-         	<property name="api">delete-liquor</property>
-         	<property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
-	     	<property name="mode">ASYNC</property>
+                <property name="name">DELETE-LIQUOR</property>
+                <property name="type">DELETE</property>
+                <property name="api">delete-liquor</property>
+                <property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
+                <property name="mode">ASYNC</property>
 
-	      	<header-parameters>
-	        	<header-parameter name="Accept">application/xml</header-parameter>
-	          	<header-parameter name="Content-Type">application/xml</header-parameter>
-	          	<header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
-	      	</header-parameters>
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                </header-parameters>
      	
-		</request>
-    </requests>
+            </request>
+        </requests>
     
-</service-descriptor>
-
+    </service-descriptor>
 
 ```
 
 
+```xml
+
+                   <!-- iOS Sample: Service Descriptor -->
+    <service-descriptor>
+    
+        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
+        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="protocol">HTTP</property>
+        <property name="instance">10.0.2.2</property>
+        <property name="port">8080</property>
+        <property name="context">CONNECT-ENTERPRISE</property>    
+
+        <requests>
+            <request>
+
+                <property name="name">GET-LIQUORS</property>
+                <property name="type">GET</property>
+                <property name="api">get-liquors</property>
+                <property name="handler">GetLiquors</property>
+                <property name="mode">SYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">ADD-LIQUOR</property>
+                <property name="type">POST</property>
+                <property name="api">add-liquor</property>
+                <property name="handler">AddLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">MODIFY-LIQUOR</property>
+                <property name="type">PUT</property>
+                <property name="api">modify-liquor</property>
+                <property name="handler">ModifyLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">DELETE-LIQUOR</property>
+                <property name="type">DELETE</property>
+                <property name="api">delete-liquor</property>
+                <property name="handler">DeleteLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                </header-parameters>
+     	
+            </request>
+        </requests>
+    
+    </service-descriptor>
+
+```
+
+
+
+```xml
+
+                 <!-- Windows Sample: Service Descriptor -->
+    <service-descriptor>
+    
+        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
+        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="protocol">HTTP</property>
+        <property name="instance">10.0.2.2</property>
+        <property name="port">8080</property>
+        <property name="context">CONNECT-ENTERPRISE</property>    
+
+        <requests>
+            <request>
+
+                <property name="name">GET-LIQUORS</property>
+                <property name="type">GET</property>
+                <property name="api">get-liquors</property>
+                <property name="handler">Siminov.Connect.Sample.Services.GetLiquors</property>
+                <property name="mode">SYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">ADD-LIQUOR</property>
+                <property name="type">POST</property>
+                <property name="api">add-liquor</property>
+         	<property name="handler">Siminov.Connect.Sample.Services.AddLiquor</property>
+	     	<property name="mode">ASYNC</property>
+
+	      	<header-parameters>
+	        	<header-parameter name="Accept">application/xml</header-parameter>
+	          	<header-parameter name="Content-Type">application/xml</header-parameter>
+	      	</header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">MODIFY-LIQUOR</property>
+                <property name="type">PUT</property>
+                <property name="api">modify-liquor</property>
+                <property name="handler">Siminov.Connect.Sample.Services.ModifyLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                </header-parameters>
+     	
+            </request>
+            <request>
+
+                <property name="name">DELETE-LIQUOR</property>
+                <property name="type">DELETE</property>
+                <property name="api">delete-liquor</property>
+                <property name="handler">Siminov.Connect.Sample.Services.DeleteLiquor</property>
+                <property name="mode">ASYNC</property>
+
+                <header-parameters>
+                    <header-parameter name="Accept">application/xml</header-parameter>
+                    <header-parameter name="Content-Type">application/xml</header-parameter>
+                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                </header-parameters>
+     	
+            </request>
+        </requests>
+    
+    </service-descriptor>
+
+```
 
 
 > <b>Note</b>: Application Developer can provide their own properties also, and by using following API's they can use properties.
@@ -249,7 +397,6 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 ![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NTAzMH0%3D--319ed5d3f67a84c5cb52e93060ec03f1cc9cabca "ApplicationDescriptor.si.xml file path")
 
 ***
-
 
 
 
