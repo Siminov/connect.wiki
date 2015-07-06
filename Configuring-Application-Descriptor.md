@@ -263,8 +263,6 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-
-
 - _**descriptor**_: Description of application. It is optional field. 
 
 - _**version**_: Version of application. It is mandatory field. Default is 0.0.
@@ -283,30 +281,35 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 
 ###### 6. Properties of notification
-<p> Push notifications let your application notify a user of new messages or events even when the user is not actively using your application. When the user taps the notification, they are sent to your application.		
+Push notifications let your application notify a user of new messages or events even when the user is not actively using your application. When the user taps the notification, they are sent to your application.		
 
 
 ###### 4. Paths of all library descriptors needed by the application.
 
-> <b>Note</b>: 
+> **Note**: 
 > - Provide full package name under which LibraryDescriptor.si.xml file is placed.
-> - Siminov framework will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+>
+> - Connect will automatically read LibraryDescriptor.si.xml file defined under package name provided.
 
 ###### 5. Event handlers implemented by application
 
 - Siminov Framework provides two type of event handlers
-<p> <b>- ISyncEvents:</b>
-It contain events associated with sync operations. such as <b>On Sync Start</b>, <b>On Sync Queued</b>, <b>On Sync Finished</b>, <b>On Sync Terminated</b>
-<p> <b>- INotificationEvents:</b>
-It contain events associated with notification. such as <b>On Notification Registered</b>, <b>On Notification Unregistered</b>, <b>On Notification Message</b>, <b>On Notification Error</b>
+
+- **Android:ISyncEvents | iOS:SICISyncEvents | Windows:ISyncEvents**:
+It contain events associated with sync operations. such as **On Sync Start**, **On Sync Queued**, **On Sync Finished**, **On Sync Terminated**
+
+- **Android:INotificationEvents | iOS:SICINotificationEvents | Windows:INotificationEvents**:
+It contain events associated with notification. such as **On Notification Registered**, **On Notification Unregistered**, **On Notification Message**, **On Notification Error**
 
 - Application can implement these event handlers based on their requirement.
 
-> <b>Note</b>
+> **Note**
+>
 > - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
+>
 > - It should always be in root folder of application assets.
 
 
-## Example: Siminov Connect Sample Application - Application Descriptor
+## Android Sample: Application Descriptor
 
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9jb25uZWN0X3RlbXBsYXRlX3NlcnZpY2VfZGVzY3JpcHRvcl9wYXRoX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQxMzk5NDQzNH0%3D--643f52a5070ccd612622b2c22b7e6c9dde7c9a8d "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "Siminov Connect Sample Application")
