@@ -13,5 +13,6 @@ Siminov Framework works based on a set of defined descriptors which can be broad
 - _**Library Descriptor - LibraryDescriptor.si.xml**_: Library Descriptor is the one who defines the properties of library.
 
 
-> <b>Note</b>: 
-> All descriptor file name should end with \textbf{.si.xml}.
+> **Note**: 
+>
+> All descriptor file name should end with **.si.xml**.
