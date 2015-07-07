@@ -56,6 +56,23 @@ There are two ways to initialize Connect on Android.
 >
 > - If you are initializing siminov from activity sub class then you should pass application context not the activity context. See above example.
 
+#### Android: IInitializer Interface
+_siminov.connect.Siminov.initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```java
+
+    public interface IInitializer {
+
+        public void addParameter(Object object);
+	
+        public void start();
+	
+    }
+
+```
+
+
 - _**Important points about Initializing Siminov**_
 
 > **Note**
@@ -73,6 +90,22 @@ There are two ways to initialize Connect on Android.
 
     id<SICIInitializer> initializer = [SIKSiminov initializer];
     [initializer initialize];
+
+```
+
+#### iOS:SIKIInitializer Interface
+[SIKSiminov initializer] API returns SIKIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
+
+
+```objective-c
+
+    @protocol SIKIInitializer <NSObject>
+
+    - (void)addParameter:(id)object;
+
+    - (void)initialize;
+
+    @end
 
 ```
 
@@ -109,42 +142,7 @@ There are two ways to initialize Connect on Android.
 ```
 
 
-
-## Android: IInitializer Interface
-_siminov.connect.Siminov.initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
-
-
-```java
-
-    public interface IInitializer {
-
-        public void addParameter(Object object);
-	
-        public void start();
-	
-    }
-
-```
-
-
-## iOS:SIKIInitializer Interface
-[SIKSiminov initializer] API returns SIKIInitializer interface through which we can pass parameters needed by Siminov Framework to work functionally.
-
-
-```objective-c
-
-    @protocol SIKIInitializer <NSObject>
-
-    - (void)addParameter:(id)object;
-
-    - (void)initialize;
-
-    @end
-
-```
-
-
-## Windows:IInitializer Interface
+#### Windows:IInitializer Interface
 _Siminov.Connect.Siminov.Initialize()_ API returns IInitializer interface implemented class through which we can pass parameters needed by Siminov Framework to work functionally.
 
 
