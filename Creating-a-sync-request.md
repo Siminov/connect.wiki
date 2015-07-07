@@ -10,7 +10,7 @@ You can customise how often it does these checks by adjusting the Refresh Interv
 To create a sync request, you must create an instance of Sync Request. Once you create an instance you have to provide it to Sync Handler.
 
 
-** Android Sample: Sync Request **
+**Android Sample: Sync Request**
 
 ```java
 
@@ -23,7 +23,7 @@ syncHandler.handle(syncRequest);
 
 ```
 
-** iOS Sample: Sync Request **
+**iOS Sample: Sync Request**
 
 ```objective-c
 
@@ -36,7 +36,7 @@ SIKSyncHandler *syncHandler = [SIKSyncHandler getInstance];
 
 ```
 
-** Windows Sample: Sync Request **
+**Windows Sample: Sync Request**
 
 ```c#
 
