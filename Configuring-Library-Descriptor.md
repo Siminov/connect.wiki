@@ -121,8 +121,10 @@ Library Descriptor is the which defines the properties of library.
 
 ###### 2. Database mapping descriptor paths needed under this database descriptor.
 
-> <b>Note</b>
+> **Note**
+>
 > - Provide full database mapping descriptor file path if you have used xml format to define ORM.
+>
 > - Provide full class path of database mapping descriptor POJO class if you have used annotation to define ORM.
 
 ###### 3. Service descriptor paths needed under the library
@@ -132,18 +134,36 @@ Library Descriptor is the which defines the properties of library.
 - Provide full sync descriptor file path.
 
 ###### 5. Important points about library descriptor
-> <b>Note</b>
+
+> **Note**
+>
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
+>
 > - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
 
-
-
-
-## Example: Siminov Connect Sample Application - Library Descriptor
+## Android Sample: Library Descriptor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_library_sample_path_example.png?token=3754038__eyJzY29wZSI6IlJhd0Jsb2I6U2ltaW5vdi9hbmRyb2lkLWNvbm5lY3QvZG9jLXJlc291cmNlcy9naXRodWItd2lraS1yZXNvdXJjZXMvc2ltaW5vdl9saWJyYXJ5X3RlbXBsYXRlX3BhdGhfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDEzOTk0OTY1fQ%3D%3D--dd68b41710352853b972ce62ee5c8a072bfefbc5 "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_library_sample_path_example.png "ApplicationDescriptor.si.xml file path")
+
+***
+
+
+## iOS Sample: Library Descriptor
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/doc-resources/github-wiki-resources/siminov_connect_library_sample_path_example.png "ApplicationDescriptor.si.xml file path")
+
+***
+
+
+## Windows Sample: Library Descriptor
+
+***
+
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/doc-resources/github-wiki-resources/siminov_connect_library_sample_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
