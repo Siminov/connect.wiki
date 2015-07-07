@@ -1,6 +1,6 @@
 This is a general exception, which is thrown through basic Siminov API, if any exception occur while performing any tasks.
 
-## Android API: Siminov Exception
+#### Android API: Siminov Exception
 
 ```java
 
@@ -19,8 +19,7 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 
 ```
 
-## iOS API: Siminov Exception
-
+#### iOS API: Siminov Exception
 
 ```objective-c
 
@@ -49,7 +48,7 @@ This is a general exception, which is thrown through basic Siminov API, if any e
 ```
 
 
-## Windows API: Siminov Exception
+#### Windows API: Siminov Exception
 
 ```c#
 
