@@ -2,9 +2,9 @@ Push notifications let your application notify a user of new messages or events 
 
 Today push notification is provide by all the platforms but in different forms and implementation. Connect provides a unique and generic implementation on all platforms with same APIs bundle.
 	
-- Android: Google Cloud Messaging Service - GCM
-- Apple: Apple Push Notification Service - APNS
-- Windows: 
+- Android: Google Cloud Messaging Services - GCM
+- Apple: Apple Push Notification Services - APNS
+- Windows: Windows Push Notification Services - WNS
 
 ## Handling Notification
 Connect provides a Notification manager which manages all operations performed on push notification. If you want to handle any of the event, then you have to register INotificationEvent handler in your Application Descriptor.
