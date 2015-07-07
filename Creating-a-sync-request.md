@@ -14,12 +14,12 @@ To create a sync request, you must create an instance of Sync Request. Once you 
 
 ```java
 
-ISyncRequest syncRequest = new SyncRequest();
-syncRequest.setName(name_of_your_sync_request);
-syncRequest.addResource(key_of_your_resource, resource);
+    ISyncRequest syncRequest = new SyncRequest();
+    syncRequest.setName(name_of_your_sync_request);
+    syncRequest.addResource(key_of_your_resource, resource);
 
-SyncHandler syncHandler = SyncHandler.getInstance();
-syncHandler.handle(syncRequest);
+    SyncHandler syncHandler = SyncHandler.getInstance();
+    syncHandler.handle(syncRequest);
 
 ```
 
@@ -27,12 +27,12 @@ syncHandler.handle(syncRequest);
 
 ```objective-c
 
-ISyncRequest syncRequest = [[SIKSyncRequest alloc] init];
-[syncRequest setName:name_of_your_sync_request];
-[syncRequest addResource:key_of_your_resource value:resource];
+    ISyncRequest syncRequest = [[SIKSyncRequest alloc] init];
+    [syncRequest setName:name_of_your_sync_request];
+    [syncRequest addResource:key_of_your_resource value:resource];
 
-SIKSyncHandler *syncHandler = [SIKSyncHandler getInstance];
-[syncHandler handle:syncRequest];
+    SIKSyncHandler *syncHandler = [SIKSyncHandler getInstance];
+    [syncHandler handle:syncRequest];
 
 ```
 
@@ -40,11 +40,11 @@ SIKSyncHandler *syncHandler = [SIKSyncHandler getInstance];
 
 ```c#
 
-ISyncRequest syncRequest = new SyncRequest();
-syncRequest.SetName(name_of_your_sync_request);
-syncRequest.AddResource(key_of_your_resource, resource);
+    ISyncRequest syncRequest = new SyncRequest();
+    syncRequest.SetName(name_of_your_sync_request);
+    syncRequest.AddResource(key_of_your_resource, resource);
 
-SyncHandler syncHandler = SyncHandler.GetInstance();
-syncHandler.Handle(syncRequest);
+    SyncHandler syncHandler = SyncHandler.GetInstance();
+    syncHandler.Handle(syncRequest);
 
 ```
