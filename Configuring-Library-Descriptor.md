@@ -139,10 +139,10 @@ Library Descriptor is the which defines the properties of library.
 >
 > - Library descriptor file name should be same as LibraryDescriptor.si.xml.
 >
-> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
+> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
 
 
-## Android Sample: Library Descriptor
+###### Android Sample: Library Descriptor
 
 ***
 
@@ -151,7 +151,7 @@ Library Descriptor is the which defines the properties of library.
 ***
 
 
-## iOS Sample: Library Descriptor
+###### iOS Sample: Library Descriptor
 
 ***
 
@@ -160,7 +160,7 @@ Library Descriptor is the which defines the properties of library.
 ***
 
 
-## Windows Sample: Library Descriptor
+###### Windows Sample: Library Descriptor
 
 ***
 
