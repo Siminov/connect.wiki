@@ -6,13 +6,13 @@
 
 ## 1. Project Setup
 
-### 1.1 Obtaining Siminov Connect
+### 1.1 Obtaining Connect
 
 - [Release Bundle Downloads] (https://github.com/Siminov/android-connect/wiki/Release-Bundle-Downloads)
 
 ### 1.2 Setting Up Application
 
-- [Using Siminov Connect Build] (https://github.com/Siminov/android-connect/wiki/Using-Siminov-Connect-Build)
+- [Using Connect Build] (https://github.com/Siminov/android-connect/wiki/Using-Connect-Build)
 
 ## 2. Building Application
 
@@ -22,16 +22,16 @@
 - [Configuring Sync Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Sync-Descriptor)
 - [Configuring Library Descriptor] (https://github.com/Siminov/android-connect/wiki/Configuring-Library-Descriptor)
 
-## 3. Start With Siminov
+## 3. Start With Connect
 
-### 3.1 Initializing Siminov
+### 3.1 Initializing Connect
 - [Initializing] (https://github.com/Siminov/android-connect/wiki/Initializing-Siminov)
 
 
 ## 4. Event Notifiers
 
-- [ISync Events] (https://github.com/Siminov/android-connect/wiki/ISync-Event)
-- [INotification Events] (https://github.com/Siminov/android-connect/wiki/INotification-Event)
+- [Sync Events] (https://github.com/Siminov/android-connect/wiki/Sync-Event)
+- [Notification Events] (https://github.com/Siminov/android-connect/wiki/Notification-Event)
 
 
 ## 5. Service
