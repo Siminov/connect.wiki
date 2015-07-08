@@ -60,5 +60,3 @@
 - [Notification Exception] (https://github.com/Siminov/android-connect/wiki/Notification-Exception)
 - [Sync Exception] (https://github.com/Siminov/android-connect/wiki/Sync-Exception)
 
-
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/3601cb9bfc8cadf6cc5899fb89bd8649 "githalytics.com")](http://githalytics.com/Siminov/android-connect)
