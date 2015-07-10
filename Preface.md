@@ -14,6 +14,3 @@ Connect is a lightweight, comprehensive, open source RESTful web API framework f
 
 ### Get Involved
 Use Siminov and report any bugs or issues you find. See [Android](https://www.github.com/Siminov/android-connect/issues), [iOS](https://www.github.com/Siminov/ios-connect/issues), [Windows](https://www.github.com/Siminov/windows-connect/issues) for details. Try your hand at fixing some bugs or implementing enhancements. Again, see [Android](https://www.github.com/Siminov/android-connect/issues), [iOS](https://www.github.com/Siminov/ios-connect/issues), [Windows](https://www.github.com/Siminov/windows-connect/issues). Engage with the community using mailing lists, forums, IRC, or other ways listed at [Siminov](https://www.github.com/Siminov). Help improve or translate this documentation. Contact us on the developer mailing list if you have interest.Spread the word. Let the rest of your organization know about the benefits of Connect.
-
-### Github Guide
-This guide is a comprehensive resource for contributing to Siminov Framework for both new and experienced contributors. It is maintained by the same community that maintains Siminov. We welcome your contributions to Siminov!
