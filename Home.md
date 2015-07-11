@@ -25,7 +25,7 @@
 ## 3. Start With Connect
 
 ### 3.1 Initializing Connect
-- [Initializing] (https://github.com/Siminov/android-connect/wiki/Initializing-Siminov)
+- [Initializing] (https://github.com/Siminov/android-connect/wiki/Initializing-Connect)
 
 
 ## 4. Event Notifiers
