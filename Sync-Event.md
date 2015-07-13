@@ -34,6 +34,23 @@
 
 ```
 
+## Windows API: Sync Event
+
+```c#
+
+    public interface ISyncEvents {
+
+        void OnStart(ISyncRequest syncRequest);
+
+        void OnQueue(ISyncRequest syncRequest);
+
+        void OnFinish(ISyncRequest syncRequest);
+
+        void OnTerminate(ISyncRequest syncRequest);
+    }
+```
+
+
 ###### 1. On Start  - [Android:onStart | iOS:onStart | Windows:OnStart]
 
 This method is called then a Sync is started. In this you can initialize resources related to Sync. Once OnStart has finished, Connect will call OnQueue.
