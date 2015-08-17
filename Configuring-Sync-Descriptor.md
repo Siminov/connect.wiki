@@ -112,7 +112,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v1.0/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -121,7 +121,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/doc-resources/github-wiki-resources/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v1.0/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -130,7 +130,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/doc-resources/github-wiki-resources/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v1.0/siminov_connect_sample_sync_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
