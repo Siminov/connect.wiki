@@ -400,7 +400,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v1.0/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -409,7 +409,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v1.0/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -418,7 +418,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/doc-resources/github-wiki-resources/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v1.0/siminov_connect_sample_service_descriptor_path_example.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
