@@ -17,7 +17,7 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 - **Stopped**: Service are considered stopped when they finish there process or are terminated.
 - **Resume**: It is possible for a service that is anywhere from paused to stopped in the lifecycle to be removed from memory by application.
 
-![Service Lifecycle] (https://raw.githubusercontent.com/Siminov/android-connect/doc-resources/github-wiki-resources/service_lifecycle.png)
+![Service Lifecycle] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v1.0/service_lifecycle.png)
 
 
 **Lifecycle Methods**: As a developer, you can handle state changes by overriding these methods within a service. It's important to note, however, that all lifecycle methods may be called on the UI thread/Non UI thread and may block the OS from performing the next piece of UI work, such as hiding the current screen, displaying a new screen, etc. As such, code in these methods should be as brief as possible to make an application feel well performing. Any long-running tasks should be executed in ASYNC Service mode.
