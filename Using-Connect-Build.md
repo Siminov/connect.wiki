@@ -5,7 +5,7 @@
 
 ***
 
-![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v1.0/siminov_connect_sample_add_siminov_jar.png)
+![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/siminov_connect_sample_add_siminov_jar.png)
 
 ***
 
@@ -13,7 +13,7 @@
 
 ***
 
-![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v1.0/siminov_connect_sample_add_siminov_jar.png)
+![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/siminov_connect_sample_add_siminov_jar.png)
 
 ***
 
@@ -21,6 +21,6 @@
 
 ***
 
-![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v1.0/siminov_connect_sample_add_siminov_jar.png)
+![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/siminov_connect_sample_add_siminov_jar.png)
 
 ***
