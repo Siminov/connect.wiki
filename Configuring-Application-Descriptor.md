@@ -251,7 +251,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
 
 ***
 
