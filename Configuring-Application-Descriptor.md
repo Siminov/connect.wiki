@@ -313,18 +313,18 @@ It contain events associated with notification. such as **On Notification Regist
 ## Android Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/siminov_connect_sample_service_descriptor_path_example.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
 ***
 
 ## iOS Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/siminov_connect_sample_service_descriptor_path_example.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
 ***
 
 
 ## Windows Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/siminov_connect_sample_service_descriptor_path_example.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
 ***
