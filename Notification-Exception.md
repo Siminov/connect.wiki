@@ -50,3 +50,22 @@ It exposes APIs to Get and Set notification exception message information.
     }
 
 ```
+
+#### JavaScript Sample: Notification Exception
+
+```javascript
+
+    function NotificationException() {
+
+        this.GetClassName = function() { }
+        this.SetClassName = function(className) { }
+
+        this.GetMethodName = function() { }
+        this.SetMethodName = function(methodName) { }
+
+        this.GetMessage = function() { }
+        this.SetMessage = function(message) { }
+
+    }
+
+```
