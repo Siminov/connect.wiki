@@ -8,7 +8,7 @@
 
 ### 1.1 Obtaining Connect
 
-- [Release Bundle Downloads] (https://github.com/Siminov/android-connect/wiki/Release-Bundle-Downloads)
+- [Release Bundle Downloads] (https://github.com/Siminov/android-core/wiki/Release-Bundle-Downloads)
 
 ### 1.2 Setting Up Application
 
