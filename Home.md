@@ -54,7 +54,7 @@
 - [Handing notification] (https://github.com/Siminov/android-connect/wiki/Handing-notification)
 
 ## 8. Exceptions
-- [Siminov Exception] (https://github.com/Siminov/android-connect/wiki/Siminov-Exception)
+- [Siminov Exception] (https://github.com/Siminov/android-core/wiki/Siminov-Exception)
 - [Service Exception] (https://github.com/Siminov/android-connect/wiki/Service-Exception)
 - [Connection Exception] (https://github.com/Siminov/android-connect/wiki/Connection-Exception)
 - [Notification Exception] (https://github.com/Siminov/android-connect/wiki/Notification-Exception)
