@@ -23,7 +23,7 @@ The Service lifecycle comprises a collection of methods exposed within the Servi
 **Lifecycle Methods**: As a developer, you can handle state changes by overriding these methods within a service. It's important to note, however, that all lifecycle methods may be called on the UI thread/Non UI thread and may block the OS from performing the next piece of UI work, such as hiding the current screen, displaying a new screen, etc. As such, code in these methods should be as brief as possible to make an application feel well performing. Any long-running tasks should be executed in ASYNC Service mode.
 
 
-- **On Start - [Android:onStart | iOS:onStart | Windows:OnStart]**: 
+- **On Start - [Android:onStart | iOS:onStart | Windows:OnStart | JavaScript:onStart]**: 
 
 This is the first method to be called when a service is created.
 
@@ -35,28 +35,28 @@ OnStart is always overridden to perform any startup initialization that may be r
 
 Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASYNC mode else OnServiceRequestInvoke.
 
-- **On Queue - [Android:onQueue | iOS:onQueue | Windows:OnQueue]**: This method is called when the service is put in the queue for the execution
+- **On Queue - [Android:onQueue | iOS:onQueue | Windows:OnQueue | JavaScript:onQueue]**: This method is called when the service is put in the queue for the execution
 
-- **On Queue - [Android:onPause | iOS:onPause | Windows:OnPause]**: This method is called when there is no network. Services should override this method if they need to:
+- **On Queue - [Android:onPause | iOS:onPause | Windows:OnPause | JavaScript:onPause]**: This method is called when there is no network. Services should override this method if they need to:
 
 1. Commit unsaved changes to persistent data
 2. Destroy or clean up other objects consuming resources
 3. Display any relevant alerts or dialogs
 
 
-- **On Resume - [Android:onResume | iOS:onResume | Windows:OnResume]**: The Connect calls this method when the Service is ready to start executing. Services should override this method to perform tasks such as:
+- **On Resume - [Android:onResume | iOS:onResume | Windows:OnResume | JavaScript:onResume]**: The Connect calls this method when the Service is ready to start executing. Services should override this method to perform tasks such as:
 
 1. Display any relevant alerts or dialogs
 2. Wire up external event handlers
 3. Listening for GPS updates
 
 
-- **On Finish - [Android:onFinish | iOS:onFinish | Windows:OnFinish]**: This is the final method that is called on a Service instance before it's destroyed and completely removed from memory. There will be no lifecycle methods called after the Service has been destroyed.
+- **On Finish - [Android:onFinish | iOS:onFinish | Windows:OnFinish | JavaScript:onFinish]**: This is the final method that is called on a Service instance before it's destroyed and completely removed from memory. There will be no lifecycle methods called after the Service has been destroyed.
 
-- **On Request Invoke - [Android:onRequestInvoke(ConnectionRequest) | iOS:onRequestInvoke:ConnectionRequest | Windows:OnRequestInvoke(ConnectionRequest)]: This method is called before Service calls Web Service API.
-
-
-- **On Request Finish - [Android:onRequestFinish(ConnectionResponse) | iOS:onRequestFinish:ConnectionResponse | Windows:OnRequestFinish(ConnectionResponse)]**: This method is called after Web Service API is executed.
+- **On Request Invoke - [Android:onRequestInvoke(ConnectionRequest) | iOS:onRequestInvoke:ConnectionRequest | Windows:OnRequestInvoke(ConnectionRequest) | JavaScript:onRequestInvoke(ConnectionRequest)]: This method is called before Service calls Web Service API.
 
 
-- **On Terminate - [Android:onTerminate(SiminovException) | iOS:onTerminate:SiminovException | Windows:OnTerminate(SiminovException)]**: This method is called when there is any exception while executing the service. Once this is called the service will be terminated and release from the memory.
+- **On Request Finish - [Android:onRequestFinish(ConnectionResponse) | iOS:onRequestFinish:ConnectionResponse | Windows:OnRequestFinish(ConnectionResponse) | JavaScript:onRequestFinish(ConnectionResponse)]**: This method is called after Web Service API is executed.
+
+
+- **On Terminate - [Android:onTerminate(SiminovException) | iOS:onTerminate:SiminovException | Windows:OnTerminate(SiminovException) | JavaScript:onTerminate(SiminovException)]**: This method is called when there is any exception while executing the service. Once this is called the service will be terminated and release from the memory.
