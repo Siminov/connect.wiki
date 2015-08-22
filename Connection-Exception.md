@@ -50,3 +50,22 @@ It exposes APIs to Get and Set connection exception information.
     }
 
 ```
+
+#### JavaScript Sample: Connection Exception
+
+```javascript
+
+    function ConnectionException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
+
+```
