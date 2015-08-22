@@ -50,3 +50,23 @@ It exposes APIs to Get and Set service exception information
     }
 
 ```
+
+
+#### JavaScript API: Service Exception 
+
+```javascript
+
+    function ServiceException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
+
+```
