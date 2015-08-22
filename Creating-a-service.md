@@ -13,7 +13,7 @@ To create a service, you must create a subclass of Service (or an existing subcl
 
 The two most important callback methods are:
 
-###### 1. On Start - [Android:onStart | iOS:onStart | Windows:OnStart]: 
+###### 1. On Start - [Android:onStart | iOS:onStart | Windows:OnStart | JavaScript:onStart]: 
 This is the first method to be called when a service is created. 
 
 - Initializing variables
@@ -22,7 +22,7 @@ This is the first method to be called when a service is created.
 
 Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASYNC mode else OnServiceRequestInvoke.
 
-###### 2. On Request Finish - [Android:onRequestFinish(ConnectionResponse) | iOS:onRequestFinish:ConnectionResponse | Windows:OnRequestFinish(ConnectionResponse)]: 
+###### 2. On Request Finish - [Android:onRequestFinish(ConnectionResponse) | iOS:onRequestFinish:ConnectionResponse | Windows:OnRequestFinish(ConnectionResponse) | JavaScript:onRequestFinish(ConnectionResponse)]: 
 
 This method is called after Web Service API is executed.
 
