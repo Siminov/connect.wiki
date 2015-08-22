@@ -49,3 +49,23 @@ It exposes APIs to Get and Set sync exception information.
     }
 
 ```
+
+
+#### JavaScript Sample: Sync Exception
+
+```javascript
+
+    function SyncException() {
+
+        this.getClassName = function() { }
+        this.setClassName = function(className) { }
+
+        this.getMethodName = function() { }
+        this.setMethodName = function(methodName) { }
+
+        this.getMessage = function() { }
+        this.setMessage = function(message) { }
+
+    }
+
+```
