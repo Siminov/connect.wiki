@@ -48,3 +48,16 @@ To create a sync request, you must create an instance of Sync Request. Once you 
     syncHandler.Handle(syncRequest);
 
 ```
+
+**JavaScript Sample: Sync Request**
+
+```javascript
+
+    var syncRequest = new SyncRequest();
+    syncRequest.setName(name_of_your_sync_request);
+    syncRequest.addResource(key_of_your_resource, resource);
+
+    var syncHandler = SyncHandler.GetInstance();
+    syncHandler.handle(syncRequest);
+
+```
