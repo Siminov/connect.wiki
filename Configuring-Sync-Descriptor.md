@@ -9,7 +9,7 @@ Sync Descriptor is the one which define synchronization of data through service.
         <property name="name">name_of_sync_handler</property>
 			
             <!-- Optional Field -->
-        <property name="sync_interval">sync_interval_in_millisecond</property>
+        <property name="sync\_interval">sync_interval_in_millisecond</property>
      				
             <!-- Optional Field -->
                 <!-- Default: SCREEN -->
