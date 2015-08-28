@@ -53,7 +53,7 @@ Once OnStart has finished, Connect will call OnServiceQueue if Service is in ASY
 
 - **On Finish - [Android:onFinish | iOS:onFinish | Windows:OnFinish | JavaScript:onFinish]**: This is the final method that is called on a Service instance before it's destroyed and completely removed from memory. There will be no lifecycle methods called after the Service has been destroyed.
 
-- **On Request Invoke - [Android:onRequestInvoke(ConnectionRequest) | iOS:onRequestInvoke:ConnectionRequest | Windows:OnRequestInvoke(ConnectionRequest) | JavaScript:onRequestInvoke(ConnectionRequest)]: This method is called before Service calls Web Service API.
+- **On Request Invoke - [Android:onRequestInvoke(ConnectionRequest) | iOS:onRequestInvoke:ConnectionRequest | Windows:OnRequestInvoke(ConnectionRequest) | JavaScript:onRequestInvoke(ConnectionRequest)]**: This method is called before Service calls Web Service API.
 
 
 - **On Request Finish - [Android:onRequestFinish(ConnectionResponse) | iOS:onRequestFinish:ConnectionResponse | Windows:OnRequestFinish(ConnectionResponse) | JavaScript:onRequestFinish(ConnectionResponse)]**: This method is called after Web Service API is executed.
