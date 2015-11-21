@@ -1,4 +1,4 @@
-![Siminov Descriptors] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/descriptors.png "Siminov Descriptors")
+![Siminov Descriptors] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/descriptors.android.png "Siminov Descriptors")
 
 Siminov Framework works based on a set of defined descriptors which can be broadly classified as 
 - _**Application Descriptor - ApplicationDescriptor.si.xml**_: Application Descriptor is the one who connects application to Siminov Framework. It provide basic information about application, which defines the behavior of application.
