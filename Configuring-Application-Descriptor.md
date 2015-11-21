@@ -243,7 +243,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/app_storage_structure.android.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -251,7 +251,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/app_storage_structure.ios.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -259,7 +259,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/app_storage_structure.png "Application Data Folder Based On Name Defined")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/app_storage_structure.windows.png "Application Data Folder Based On Name Defined")
 
 ***
 
@@ -313,18 +313,18 @@ It contain events associated with notification. such as **On Notification Regist
 ## Android Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/application_descriptor_path.android.png "Siminov Connect Sample Application")
 ***
 
 ## iOS Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/application_descriptor_path.ios.png "Siminov Connect Sample Application")
 ***
 
 
 ## Windows Sample: Application Descriptor
 
 ***
-![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/application_descriptor_path.png "Siminov Connect Sample Application")
+![Siminov Connect Sample Application] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/application_descriptor_path.windows.png "Siminov Connect Sample Application")
 ***
