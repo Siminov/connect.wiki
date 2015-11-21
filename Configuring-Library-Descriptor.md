@@ -148,7 +148,7 @@ Library Descriptor is the which defines the properties of library.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/android-connect/docs/github/v2.0/library_descriptor_path.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.android.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -157,7 +157,7 @@ Library Descriptor is the which defines the properties of library.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/ios-connect/docs/github/v2.0/library_descriptor_path.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.ios.png "ApplicationDescriptor.si.xml file path")
 
 ***
 
@@ -166,6 +166,6 @@ Library Descriptor is the which defines the properties of library.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/windows-connect/docs/github/v2.0/library_descriptor_path.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.windows.png "ApplicationDescriptor.si.xml file path")
 
 ***
