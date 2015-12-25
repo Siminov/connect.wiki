@@ -100,8 +100,8 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
     <service-descriptor>
     
-        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
-        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="name">SIMINOV-CONNECT-BOOKS-SERVICE</property>
+        <property name="description">Siminov Connect Books Service</property>
         <property name="protocol">HTTP</property>
         <property name="instance">10.0.2.2</property>
         <property name="port">8080</property>
@@ -110,10 +110,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         <requests>
             <request>
 
-                <property name="name">GET-LIQUORS</property>
+                <property name="name">GET-BOOKS</property>
                 <property name="type">GET</property>
-                <property name="api">get-liquors</property>
-                <property name="handler">siminov.connect.sample.services.GetLiquors</property>
+                <property name="api">get-books</property>
+                <property name="handler">siminov.connect.sample.services.GetBooks</property>
                 <property name="mode">SYNC</property>
 
                 <header-parameters>
@@ -124,10 +124,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">ADD-LIQUOR</property>
+                <property name="name">ADD-BOOK</property>
                 <property name="type">POST</property>
-                <property name="api">add-liquor</property>
-                <property name="handler">siminov.connect.sample.services.AddLiquor</property>
+                <property name="api">add-book</property>
+                <property name="handler">siminov.connect.sample.services.AddBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
@@ -138,10 +138,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">MODIFY-LIQUOR</property>
+                <property name="name">MODIFY-BOOK</property>
                 <property name="type">PUT</property>
-                <property name="api">modify-liquor</property>
-                <property name="handler">siminov.connect.sample.services.ModifyLiquor</property>
+                <property name="api">modify-book</property>
+                <property name="handler">siminov.connect.sample.services.ModifyBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
@@ -152,16 +152,16 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">DELETE-LIQUOR</property>
+                <property name="name">DELETE-BOOK</property>
                 <property name="type">DELETE</property>
-                <property name="api">delete-liquor</property>
-                <property name="handler">siminov.connect.sample.services.DeleteLiquor</property>
+                <property name="api">delete-book</property>
+                <property name="handler">siminov.connect.sample.services.DeleteBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
                     <header-parameter name="Accept">application/xml</header-parameter>
                     <header-parameter name="Content-Type">application/xml</header-parameter>
-                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                    <header-parameter name="name">{@resource BOOK_TITLE}</header-parameter>
                 </header-parameters>
      	
             </request>
@@ -177,8 +177,8 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
                    <!-- iOS Sample: Service Descriptor -->
     <service-descriptor>
     
-        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
-        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="name">SIMINOV-CONNECT-BOOKS-SERVICE</property>
+        <property name="description">Siminov Connect Books Service</property>
         <property name="protocol">HTTP</property>
         <property name="instance">10.0.2.2</property>
         <property name="port">8080</property>
@@ -187,10 +187,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         <requests>
             <request>
 
-                <property name="name">GET-LIQUORS</property>
+                <property name="name">GET-BOOKS</property>
                 <property name="type">GET</property>
-                <property name="api">get-liquors</property>
-                <property name="handler">GetLiquors</property>
+                <property name="api">get-books</property>
+                <property name="handler">GetBooks</property>
                 <property name="mode">SYNC</property>
 
                 <header-parameters>
@@ -201,10 +201,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">ADD-LIQUOR</property>
+                <property name="name">ADD-BOOK</property>
                 <property name="type">POST</property>
-                <property name="api">add-liquor</property>
-                <property name="handler">AddLiquor</property>
+                <property name="api">add-book</property>
+                <property name="handler">AddBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
@@ -215,10 +215,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">MODIFY-LIQUOR</property>
+                <property name="name">MODIFY-BOOK</property>
                 <property name="type">PUT</property>
-                <property name="api">modify-liquor</property>
-                <property name="handler">ModifyLiquor</property>
+                <property name="api">modify-book</property>
+                <property name="handler">ModifyBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
@@ -229,16 +229,16 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">DELETE-LIQUOR</property>
+                <property name="name">DELETE-BOOK</property>
                 <property name="type">DELETE</property>
-                <property name="api">delete-liquor</property>
-                <property name="handler">DeleteLiquor</property>
+                <property name="api">delete-book</property>
+                <property name="handler">DeleteBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
                     <header-parameter name="Accept">application/xml</header-parameter>
                     <header-parameter name="Content-Type">application/xml</header-parameter>
-                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                    <header-parameter name="name">{@resource BOOK_TITLE}</header-parameter>
                 </header-parameters>
      	
             </request>
@@ -255,8 +255,8 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
                  <!-- Windows Sample: Service Descriptor -->
     <service-descriptor>
     
-        <property name="name">SIMINOV-CONNECT-LIQUORS-SERVICE</property>
-        <property name="description">Siminov Connect Liquors Service</property>
+        <property name="name">SIMINOV-CONNECT-BOOKS-SERVICE</property>
+        <property name="description">Siminov Connect Books Service</property>
         <property name="protocol">HTTP</property>
         <property name="instance">10.0.2.2</property>
         <property name="port">8080</property>
@@ -265,10 +265,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
         <requests>
             <request>
 
-                <property name="name">GET-LIQUORS</property>
+                <property name="name">GET-BOOKS</property>
                 <property name="type">GET</property>
-                <property name="api">get-liquors</property>
-                <property name="handler">Siminov.Connect.Sample.Services.GetLiquors</property>
+                <property name="api">get-books</property>
+                <property name="handler">Siminov.Connect.Sample.Services.GetBooks</property>
                 <property name="mode">SYNC</property>
 
                 <header-parameters>
@@ -279,10 +279,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">ADD-LIQUOR</property>
+                <property name="name">ADD-BOOK</property>
                 <property name="type">POST</property>
-                <property name="api">add-liquor</property>
-         	<property name="handler">Siminov.Connect.Sample.Services.AddLiquor</property>
+                <property name="api">add-book</property>
+         	<property name="handler">Siminov.Connect.Sample.Services.AddBook</property>
 	     	<property name="mode">ASYNC</property>
 
 	      	<header-parameters>
@@ -293,10 +293,10 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">MODIFY-LIQUOR</property>
+                <property name="name">MODIFY-BOOK</property>
                 <property name="type">PUT</property>
-                <property name="api">modify-liquor</property>
-                <property name="handler">Siminov.Connect.Sample.Services.ModifyLiquor</property>
+                <property name="api">modify-book</property>
+                <property name="handler">Siminov.Connect.Sample.Services.ModifyBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
@@ -307,16 +307,16 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
             </request>
             <request>
 
-                <property name="name">DELETE-LIQUOR</property>
+                <property name="name">DELETE-BOOK</property>
                 <property name="type">DELETE</property>
-                <property name="api">delete-liquor</property>
-                <property name="handler">Siminov.Connect.Sample.Services.DeleteLiquor</property>
+                <property name="api">delete-book</property>
+                <property name="handler">Siminov.Connect.Sample.Services.DeleteBook</property>
                 <property name="mode">ASYNC</property>
 
                 <header-parameters>
                     <header-parameter name="Accept">application/xml</header-parameter>
                     <header-parameter name="Content-Type">application/xml</header-parameter>
-                    <header-parameter name="name">{@resource LIQUOR_NAME}</header-parameter>
+                    <header-parameter name="name">{@resource BOOK_TITLE}</header-parameter>
                 </header-parameters>
      	
             </request>
