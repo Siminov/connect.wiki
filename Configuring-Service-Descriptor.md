@@ -2,7 +2,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ```xml
 
-                  <!-- Design Of ServiceDescriptor.si.xml -->
+                  <!-- Design Of ServiceDescriptor.xml -->
     <service-descriptor>
     
         <!-- General Service Properties -->
@@ -393,14 +393,14 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 > **Note**
 >
-> You can specify any name for ServiceDescriptor.si.xml file.
+> You can specify any name for ServiceDescriptor.xml file.
 
 
 ###### Android Sample: Service Descriptor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.android.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.android.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -409,7 +409,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.ios.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.ios.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -418,7 +418,7 @@ Service Descrptor is one which define the structure of your RESTful Web Service 
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.windows.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/service_descriptor_path.windows.png "ApplicationDescriptor.xml file path")
 
 ***
 
