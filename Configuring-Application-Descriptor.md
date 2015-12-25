@@ -2,7 +2,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ```xml
 
-                    <!-- Design Of ApplicationDescriptor.si.xml -->
+                    <!-- Design Of ApplicationDescriptor.xml -->
     <siminov>
     
         <!-- General Application Description Properties -->
@@ -69,7 +69,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ```xml
 
-                  <!-- Android Sample: ApplicationDescriptor.si.xml -->
+                  <!-- Android Sample: ApplicationDescriptor.xml -->
 
     <siminov>
 
@@ -79,15 +79,15 @@ Application Descriptor is the one which connects application to Siminov framewor
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
         <!-- Service Descriptors -->
         <service-descriptors>
             <service-descriptor>Book-Services/Books.xml</service-descriptor>
-            <service-descriptor>Book-Services/Lessions.si.xml</service-descriptor>
-            <service-descriptor>Book-Services/NotificationService.si.xml</service-descriptor>
+            <service-descriptor>Book-Services/Lessions.xml</service-descriptor>
+            <service-descriptor>Book-Services/NotificationService.xml</service-descriptor>
         </service-descriptors>
 	
 	
@@ -119,7 +119,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ```xml
 								
-               <!-- iOS Sample: ApplicationDescriptor.si.xml -->
+               <!-- iOS Sample: ApplicationDescriptor.xml -->
 
     <siminov>
 
@@ -129,7 +129,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -169,7 +169,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
 ```xml
 	
-                  <!-- Windows Sample: ApplicationDescriptor.si.xml -->
+                  <!-- Windows Sample: ApplicationDescriptor.xml -->
 
     <siminov>
 
@@ -179,7 +179,7 @@ Application Descriptor is the one which connects application to Siminov framewor
 
         <!-- Database Descriptors -->
         <database-descriptors>
-            <database-descriptor>DatabaseDescriptor.si.xml</database-descriptor>
+            <database-descriptor>DatabaseDescriptor.xml</database-descriptor>
         </database-descriptors>
 
 	
@@ -287,9 +287,9 @@ Push notifications let your application notify a user of new messages or events 
 ###### 4. Paths of all library descriptors needed by the application.
 
 > **Note**: 
-> - Provide full package name under which LibraryDescriptor.si.xml file is placed.
+> - Provide full package name under which LibraryDescriptor.xml file is placed.
 >
-> - Connect will automatically read LibraryDescriptor.si.xml file defined under package name provided.
+> - Connect will automatically read LibraryDescriptor.xml file defined under package name provided.
 
 ###### 5. Event handlers implemented by application
 
@@ -305,7 +305,7 @@ It contain events associated with notification. such as **On Notification Regist
 
 > **Note**
 >
-> - Application descriptor file name should always be same as ApplicationDescriptor.si.xml only.
+> - Application descriptor file name should always be same as ApplicationDescriptor.xml only.
 >
 > - It should always be in root folder of application assets.
 
