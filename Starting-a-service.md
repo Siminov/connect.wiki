@@ -9,9 +9,9 @@ Using this API you can add additional resources to your service.
 
 ```java
 
-    LiquorBrand liquorBrand = new LiquorBrand();
-    liquorBrand.addResource(key_of_your_resource, your_resource);
-    liquorBrand.invoke();
+    Lession lession = new Lession();
+    lession.addResource(key_of_your_resource, your_resource);
+    lession.invoke();
 
 ```
 
@@ -19,9 +19,9 @@ Using this API you can add additional resources to your service.
 
 ```objective-c
 
-    LiquorBrand *liquorBrand = [[LiquorBrand alloc] init];
-    [liquorBrand addResource:key_of_your_resource resource:your_resource];
-    [liquorBrand invoke];
+    Lession *lession = [[Lession alloc] init];
+    [lession addResource:key_of_your_resource resource:your_resource];
+    [lession invoke];
 
 ```
 
@@ -30,9 +30,9 @@ Using this API you can add additional resources to your service.
 
 ```c#
 
-    LiquorBrand liquorBrand = new LiquorBrand();
-    liquorBrand.AddResource(key_of_your_resource, your_resource);
-    liquorBrand.Invoke();
+    Lession lession = new Lession();
+    lession.AddResource(key_of_your_resource, your_resource);
+    lession.Invoke();
 
 ```
 
@@ -41,8 +41,8 @@ Using this API you can add additional resources to your service.
 
 ```javascript
 
-    var liquorBrand = new LiquorBrand();
-    liquorBrand.addResource(key_of_your_resource, your_resource);
-    liquorBrand.invoke();
+    var lession = new Lession();
+    lession.addResource(key_of_your_resource, your_resource);
+    lession.invoke();
 
 ```
