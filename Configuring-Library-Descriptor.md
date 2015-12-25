@@ -2,7 +2,7 @@ Library Descriptor is the which defines the properties of library.
 
 ```xml
 
-                 <!-- Design Of LibraryDescriptor.si.xml -->
+                 <!-- Design Of LibraryDescriptor.xml -->
 
     <library-descriptor>
 
@@ -55,7 +55,7 @@ Library Descriptor is the which defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	 
     </library-descriptor>
@@ -73,7 +73,7 @@ Library Descriptor is the which defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	  
     </library-descriptor>
@@ -90,7 +90,7 @@ Library Descriptor is the which defines the properties of library.
         <property name="description">Siminov Core Library Sample</property>
 
         <entity-descriptors>
-            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.si.xml</entity-descriptor>
+            <entity-descriptor>SIMINOV-CORE-SAMPLE.Credential.xml</entity-descriptor>
         </entity-descriptors>
 	  
     </library-descriptor>
@@ -139,16 +139,16 @@ Library Descriptor is the which defines the properties of library.
 
 > **Note**
 >
-> - Library descriptor file name should be same as LibraryDescriptor.si.xml.
+> - Library descriptor file name should be same as LibraryDescriptor.xml.
 >
-> - It should always be in root package specified in DatabaseDescriptor.si.xml file.
+> - It should always be in root package specified in DatabaseDescriptor.xml file.
 
 
 ###### Android Sample: Library Descriptor
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.android.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.android.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -157,7 +157,7 @@ Library Descriptor is the which defines the properties of library.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.ios.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.ios.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -166,6 +166,6 @@ Library Descriptor is the which defines the properties of library.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.windows.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/library_descriptor_path.windows.png "ApplicationDescriptor.xml file path")
 
 ***
