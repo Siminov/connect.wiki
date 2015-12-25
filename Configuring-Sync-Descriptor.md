@@ -32,11 +32,11 @@ Sync Descriptor is the one which define synchronization of data through service.
                <!-- Android Sample: Sync Descriptor -->
 
     <sync-descriptor>
-        <property name="name">SYNC-LIQUORS</property>
+        <property name="name">SYNC-BOOKS</property>
         <property name="interval">5000</property>
 	
         <service-descriptors>
-            <service-descriptor>SIMINOV-CONNECT-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
+            <service-descriptor>SIMINOV-CONNECT-BOOKS-SERVICE.GET-BOOKS</service-descriptor>
         </service-descriptors>
     </sync-descriptor>
 
@@ -48,11 +48,11 @@ Sync Descriptor is the one which define synchronization of data through service.
                <!-- iOS Sample: Sync Descriptor -->
 
     <sync-descriptor>
-        <property name="name">SYNC-LIQUORS</property>
+        <property name="name">SYNC-BOOKS</property>
         <property name="interval">5000</property>
 	
         <service-descriptors>
-            <service-descriptor>SIMINOV-CONNECT-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
+            <service-descriptor>SIMINOV-CONNECT-BOOKS-SERVICE.GET-BOOKS</service-descriptor>
         </service-descriptors>
     </sync-descriptor>
 
@@ -63,11 +63,11 @@ Sync Descriptor is the one which define synchronization of data through service.
 
              <!-- Windows Sample: Sync Descriptor -->
     <sync-descriptor>
-        <property name="name">SYNC-LIQUORS</property>
+        <property name="name">SYNC-BOOKS</property>
         <property name="interval">5000</property>
 	
         <service-descriptors>
-            <service-descriptor>SIMINOV-CONNECT-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
+            <service-descriptor>SIMINOV-CONNECT-BOOKS-SERVICE.GET-BOOKS</service-descriptor>
         </service-descriptors>
     </sync-descriptor>
 
@@ -78,11 +78,11 @@ Sync Descriptor is the one which define synchronization of data through service.
 
              <!-- JavaScript Sample: Sync Descriptor -->
     <sync-descriptor>
-        <property name="name">SYNC-LIQUORS</property>
+        <property name="name">SYNC-BOOKS</property>
         <property name="interval">5000</property>
 	
         <service-descriptors>
-            <service-descriptor>SIMINOV-CONNECT-LIQUORS-SERVICE.GET-LIQUORS</service-descriptor>
+            <service-descriptor>SIMINOV-CONNECT-BOOKS-SERVICE.GET-BOOKS</service-descriptor>
         </service-descriptors>
     </sync-descriptor>
 
