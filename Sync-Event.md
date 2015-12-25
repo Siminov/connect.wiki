@@ -4,11 +4,11 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 >
 > - **Event Handler:** It can be define in both Native and Web.
 >
-> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using Native language. Specify full model class path and name in ApplicationDescriptor.si.xml.
+> - **Native Event Handler:** If you want to handle Event in Native then define Event Handler using Native language. Specify full model class path and name in ApplicationDescriptor.xml.
 >
-> - **Hybrid Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript function name in ApplicationDescriptor.si.xml.
+> - **Hybrid Event Handler:** If you want to handle Event in Web then define Event Handler using JavaScript. Specify only JavaScript function name in ApplicationDescriptor.xml.
 >
-> - **Both (Native/Hybrid) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.si.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
+> - **Both (Native/Hybrid) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
 
 **ISync** is a event handler which automatically gets triggered when action happen with sync. Application have to provide implementation for _ISync_ event notifier and register them with siminov.
