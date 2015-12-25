@@ -127,7 +127,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.android.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.android.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -136,7 +136,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.ios.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.ios.png "ApplicationDescriptor.xml file path")
 
 ***
 
@@ -145,7 +145,7 @@ Sync Descriptor is the one which define synchronization of data through service.
 
 ***
 
-![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.windows.png "ApplicationDescriptor.si.xml file path")
+![Application Data Folder Based On Name Defined] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/sync_descriptor_path.windows.png "ApplicationDescriptor.xml file path")
 
 ***
 
