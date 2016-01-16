@@ -61,3 +61,19 @@ To create a sync request, you must create an instance of Sync Request. Once you 
     syncHandler.handle(syncRequest);
 
 ```
+
+```javascript
+
+    var syncRequest = new SyncRequest();
+    syncRequest.setName(name_of_your_sync_request);
+    syncRequest.addResource(key_of_your_resource, resource);
+
+    var syncHandler = SyncHandler.GetInstance();
+    var callback = new Callback();
+    callback.onSuccess = function() {
+    
+    }
+
+    syncHandler.handleAsync(syncRequest, callback);
+
+```
