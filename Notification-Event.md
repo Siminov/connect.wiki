@@ -9,7 +9,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 >
 > - **Both (Native/Hybrid) Event Handler:** If you want to handle Event in both Native and Web then define Event Handler in both Native and JavaScript. Specify full model class path and name in ApplicationDescriptor.xml, no need to define for JavaScript because Siminov will automatically assume same name for it.
 
-## Android API: Notification Event 
+## Android API: Notification Events
 
 ```java
 
@@ -26,7 +26,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-## iOS API: Notification Event
+## iOS API: Notification Events
 
 ```objective-c
 
@@ -44,7 +44,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-## Windows API: Notification Event
+## Windows API: Notification Events
 
 ```c#
 
@@ -62,7 +62,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 ```
 
 
-**JavaScript API: Notification Event**
+## JavaScript API: Notification Events
 
 ```java
 
