@@ -1,4 +1,4 @@
-- Download Connect build from [Builds](http://www.siminov.com/build.html)
+- Download Connect build from [Builds](http://siminov.com/build.html)
 - Add Connect build files into your application.
 
 **Android Sample** - Adding Connect JAR files into app
