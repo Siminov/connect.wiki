@@ -46,3 +46,17 @@ Using this API you can add additional resources to your service.
     lession.invoke();
 
 ```
+
+```javascript
+
+    var lession = new Lession();
+    lession.addResource(key_of_your_resource, your_resource);
+
+    var callback = new Callback();
+    callback.onSuccess = function() {
+
+    }
+
+    lession.invokeAsync(callback);
+
+```
