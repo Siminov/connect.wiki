@@ -41,6 +41,8 @@ Using this API you can add additional resources to your service.
 
 ```javascript
 
+            /** Starting a Service Sample **/
+
     var lession = new Lession();
     lession.addResource(key_of_your_resource, your_resource);
     lession.invoke();
@@ -48,6 +50,8 @@ Using this API you can add additional resources to your service.
 ```
 
 ```javascript
+
+            /** Starting a Service Async Sample **/
 
     var lession = new Lession();
     lession.addResource(key_of_your_resource, your_resource);
