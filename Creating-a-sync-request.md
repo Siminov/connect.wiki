@@ -53,6 +53,8 @@ To create a sync request, you must create an instance of Sync Request. Once you 
 
 ```javascript
 
+            /** Sync Request Sample **/
+
     var syncRequest = new SyncRequest();
     syncRequest.setName(name_of_your_sync_request);
     syncRequest.addResource(key_of_your_resource, resource);
@@ -63,6 +65,8 @@ To create a sync request, you must create an instance of Sync Request. Once you 
 ```
 
 ```javascript
+
+            /** Sync Request Async Sample **/
 
     var syncRequest = new SyncRequest();
     syncRequest.setName(name_of_your_sync_request);
