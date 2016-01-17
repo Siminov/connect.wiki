@@ -1,1 +1,1 @@
-© 2014-2016 Siminov Software Solution LLP. All Rights Reserved.
+© [2014-2016] Siminov Software Solution LLP. All Rights Reserved.
