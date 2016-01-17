@@ -13,7 +13,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 **ISync** is a event handler which automatically gets triggered when action happen with sync. Application have to provide implementation for _ISync_ event notifier and register them with siminov.
 
-## Android API: Sync Events
+### Android API: Sync Events
 
 ```java
 
@@ -29,7 +29,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
     }
 ```
 
-## iOS API: Sync Events
+### iOS API: Sync Events
 
 ```objective-c
 
@@ -47,7 +47,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 
 ```
 
-## Windows API: Sync Events
+### Windows API: Sync Events
 
 ```c#
 
@@ -64,7 +64,7 @@ Siminov Framework provides few event notifiers which gets triggered based on par
 ```
 
 
-## JavaScript API: Sync Events
+### JavaScript API: Sync Events
 
 ```java
 
