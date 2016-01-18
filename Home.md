@@ -13,6 +13,7 @@
 ### 1.2 Setting Up Application
 
 - [Using Connect Build] (https://github.com/Siminov/android-connect/wiki/Using-Connect-Build)
+- [Using Xamarin Build] (https://github.com/Siminov/android-connect/wiki/Using-Xamarin-Build)
 
 ## 2. Building Application
 
