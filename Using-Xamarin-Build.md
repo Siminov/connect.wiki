@@ -5,6 +5,6 @@
 
 ***
 
-![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/adding_build_files.windows.png)
+![Adding Siminov Connect JAR] (https://raw.githubusercontent.com/Siminov/connect/docs/github/v2.0/adding_build_files.xamarin.png)
 
 ***
