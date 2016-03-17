@@ -1,4 +1,4 @@
-- Download Connect build from [Builds](http://siminov.com/build.html)
+- Download Connect build from [Builds](http://siminov.github.io/build.html)
 - Add Connect build files into your application.
 
 **Windows Sample** - Adding Core and Connect .dll files into your app 
